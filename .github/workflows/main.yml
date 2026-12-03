@@ -1,42 +1,36 @@
-name: Build ApplicationLoopback
-
+name: update-sports-data
 on:
+  schedule:
+    - cron: "*/30 * * * *"     # UTC
   workflow_dispatch:
-
+    inputs:
+      date:      { description: "YYYY-MM-DD (اختياري)", required: false, default: "" }
+      limit_new: { description: "أقصى قنوات جديدة", required: false, default: "60" }
+permissions: { contents: write }
+concurrency: { group: update-sports-data, cancel-in-progress: false }
 jobs:
-  build:
-    runs-on: windows-latest
-
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
-      - name: Download source
-        uses: actions/checkout@v4
-
-      - name: Setup MSBuild
-        uses: microsoft/setup-msbuild@v2
-
-      - name: Restore NuGet packages
-        shell: cmd
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - name: Run scraper
+        env:
+          APP_TZ: Africa/Cairo
+          REQ_DELAY: "0.4"
+          MAX_NEW_CHANNELS: ${{ github.event.inputs.limit_new || '60' }}
         run: |
-          nuget restore loopback\helper\packages.config ^
-            -PackagesDirectory loopback\helper\packages ^
-            -NonInteractive
-
-      - name: Build ApplicationLoopback
-        shell: cmd
+          if [ -n "${{ github.event.inputs.date }}" ]; then
+            python main.py --date "${{ github.event.inputs.date }}"
+          else
+            python main.py
+          fi
+      - name: Commit changed JSON
         run: |
-          msbuild loopback\helper\ApplicationLoopback.vcxproj ^
-            /m ^
-            /p:Configuration=Release ^
-            /p:Platform=x64 ^
-            /p:RestorePackagesConfig=false
-
-      - name: Find generated executable
-        shell: powershell
-        run: |
-          Get-ChildItem -Path . -Recurse -Filter ApplicationLoopback.exe
-
-      - name: Upload executable
-        uses: actions/upload-artifact@v4
-        with:
-          name: ApplicationLoopback-x64
-          path: '**/ApplicationLoopback.exe'
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --staged --quiet && echo "No changes." || { git commit -m "data: refresh $(date -u +'%Y-%m-%d %H:%M UTC')"; git push; }
