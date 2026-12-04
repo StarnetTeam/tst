@@ -1,26 +1,50 @@
 name: update-sports-data
+
 on:
   schedule:
-    - cron: "*/30 * * * *"     # UTC
+    # كل 30 دقيقة. GitHub Actions يستخدم UTC دائمًا.
+    - cron: "*/30 * * * *"
   workflow_dispatch:
     inputs:
-      date:      { description: "YYYY-MM-DD (اختياري)", required: false, default: "" }
-      limit_new: { description: "أقصى قنوات جديدة", required: false, default: "60" }
-permissions: { contents: write }
-concurrency: { group: update-sports-data, cancel-in-progress: false }
+      date:
+        description: "تاريخ اختياري بصيغة YYYY-MM-DD (افتراضي: اليوم بتوقيت القاهرة)"
+        required: false
+        default: ""
+      limit_new:
+        description: "أقصى عدد قنوات جديدة تُسحب في التشغيل الواحد"
+        required: false
+        default: "60"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-sports-data
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
-        with: { python-version: "3.12", cache: pip }
-      - run: pip install -r requirements.txt
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
       - name: Run scraper
         env:
           APP_TZ: Africa/Cairo
           REQ_DELAY: "0.4"
+          REQ_RETRIES: "3"
+          REQ_TIMEOUT: "45"
           MAX_NEW_CHANNELS: ${{ github.event.inputs.limit_new || '60' }}
         run: |
           if [ -n "${{ github.event.inputs.date }}" ]; then
@@ -28,9 +52,32 @@ jobs:
           else
             python main.py
           fi
+
+      - name: Show summary
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          for p in ("data/matches.json", "data/Feeds.json", "data/channels_cache.json"):
+              f = pathlib.Path(p)
+              if not f.exists():
+                  print(p, "MISSING"); continue
+              d = json.loads(f.read_text(encoding="utf-8"))
+              if p.endswith("matches.json"):
+                  print(p, "| matches:", d["stats"]["matches"], "| channels:", d["stats"]["channels_in_output"])
+              elif p.endswith("Feeds.json"):
+                  print(p, "| feeds:", d.get("count"))
+              else:
+                  print(p, "| cached channels:", d["meta"]["count"])
+          PY
+
       - name: Commit changed JSON
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/
-          git diff --staged --quiet && echo "No changes." || { git commit -m "data: refresh $(date -u +'%Y-%m-%d %H:%M UTC')"; git push; }
+          if git diff --staged --quiet; then
+            echo "No changes."
+          else
+            git commit -m "data: refresh $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
