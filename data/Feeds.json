@@ -1,16 +1,11 @@
 {
-  "generated_at_utc": "2026-12-04T20:57:33Z",
-  "generated_at_local": "2026-12-04 22:57",
+  "generated_at_utc": "2026-12-04T21:28:25Z",
+  "generated_at_local": "2026-12-04 23:28",
   "timezone": "Africa/Cairo",
   "date": "2026-12-04",
-  "source": {
-    "channel": "https://t.me/pomfeed",
-    "feed": "https://tg.i-c-a.su/rss/pomfeed"
-  },
   "count": 92,
   "feeds": [
     {
-      "id": "1796416279-eutelsat 7c 7e-11093",
       "published_at_utc": "2026-12-04T20:31:19Z",
       "published_at_local": "2026-12-04 22:31",
       "category": "VOLLEYBALL",
@@ -25,11 +20,9 @@
       "key_cw": "15 58 35 A2 71 42 63 16",
       "service_id": "Polsat Sport",
       "quality": "4:2:2",
-      "tuning_line": "Eutelsat 7C ( 7E ) | 11093 V | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 7C ( 7E ) | 11093 V | SR 7200"
     },
     {
-      "id": "1796416274-türksat 3a 4a 5b 6a -11048",
       "published_at_utc": "2026-12-04T20:31:14Z",
       "published_at_local": "2026-12-04 22:31",
       "category": "RUGBY",
@@ -44,11 +37,9 @@
       "key_cw": "F4 86 45 BF 16 43 F1 4A",
       "service_id": "DEFAULT | EBUER",
       "quality": "HD",
-      "tuning_line": "Türksat 3A/4A/5B/6A ( 42E ) | 11048 V | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Türksat 3A/4A/5B/6A ( 42E ) | 11048 V | SR 7200"
     },
     {
-      "id": "1796416270-hotbird 13f 13g 13e-10847",
       "published_at_utc": "2026-12-04T20:31:10Z",
       "published_at_local": "2026-12-04 22:31",
       "category": "HANDBALL",
@@ -63,11 +54,9 @@
       "key_cw": "FF FD D1 CD 20 4E 79 E7",
       "service_id": "ITA-415 Main",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 10847 V | SR 7199",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 10847 V | SR 7199"
     },
     {
-      "id": "1796416265-english scotish wels-",
       "published_at_utc": "2026-12-04T20:31:05Z",
       "published_at_local": "2026-12-04 22:31",
       "category": "ENGLAND_FOOTBALL",
@@ -82,11 +71,9 @@
       "key_cw": null,
       "service_id": "Cw nie działa",
       "quality": null,
-      "tuning_line": "⚽ ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E, 23.5°E , 10°E, , 7°E , 100.5°E , 0.8°WEST",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "⚽ ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E, 23.5°E , 10°E, , 7°E , 100.5°E , 0.8°WEST"
     },
     {
-      "id": "1796416261-hotbird 13f 13g 13e-11061",
       "published_at_utc": "2026-12-04T20:31:01Z",
       "published_at_local": "2026-12-04 22:31",
       "category": "ENGLAND_FOOTBALL",
@@ -101,11 +88,9 @@
       "key_cw": "FE 33 6A 9B 34 26 C3 1D",
       "service_id": "Pitch Sheffield v West Ham",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11061 V | SR 7119",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11061 V | SR 7119"
     },
     {
-      "id": "1796416257-hotbird 13f 13g 13e-11061",
       "published_at_utc": "2026-12-04T20:30:57Z",
       "published_at_local": "2026-12-04 22:30",
       "category": "ENGLAND_FOOTBALL",
@@ -120,11 +105,9 @@
       "key_cw": "FE 33 6A 9B 34 26 C3 1D",
       "service_id": "Pitch Sheffield v West Ham",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11061 V | SR 7119",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11061 V | SR 7119"
     },
     {
-      "id": "1796412692-asiasat 5 100 5e-4164",
       "published_at_utc": "2026-12-04T19:31:32Z",
       "published_at_local": "2026-12-04 21:31",
       "category": "OTHER",
@@ -139,11 +122,9 @@
       "key_cw": "FF DD D1 AD 20 4E 01 6F",
       "service_id": "GCUK Enc 08",
       "quality": "4:2:0",
-      "tuning_line": "AsiaSat 5 ( 100.5E ) | 4164 H | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "AsiaSat 5 ( 100.5E ) | 4164 H | SR 7200"
     },
     {
-      "id": "1796412683-eutelsat 3b 3e-11499",
       "published_at_utc": "2026-12-04T19:31:23Z",
       "published_at_local": "2026-12-04 21:31",
       "category": "OTHER",
@@ -158,11 +139,9 @@
       "key_cw": "FC D1 12 DF 04 CC 80 50",
       "service_id": "EL095 MAIN BRU - BEV | EMG",
       "quality": "HD",
-      "tuning_line": "Eutelsat 3B ( 3E ) | 11499 V | SR 7499",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 3B ( 3E ) | 11499 V | SR 7499"
     },
     {
-      "id": "1796412659-hotbird 13f 13g 13e-10828",
       "published_at_utc": "2026-12-04T19:30:59Z",
       "published_at_local": "2026-12-04 21:30",
       "category": "HANDBALL",
@@ -177,11 +156,9 @@
       "key_cw": "FF AB D1 7B 20 4E 79 E7",
       "service_id": "POL-142 Main",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 10828 H | SR 7199",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 10828 H | SR 7199"
     },
     {
-      "id": "1796412654-hotbird 13f 13g 13e-11071",
       "published_at_utc": "2026-12-04T19:30:54Z",
       "published_at_local": "2026-12-04 21:30",
       "category": "RUGBY",
@@ -196,11 +173,9 @@
       "key_cw": "11 DD 01 EF AA 7A A7 CB",
       "service_id": "Pitch Rugby Bath v Bristol",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11071 V | SR 7120",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11071 V | SR 7120"
     },
     {
-      "id": "1796412650-türksat 3a 4a 5b 6a -11245",
       "published_at_utc": "2026-12-04T19:30:50Z",
       "published_at_local": "2026-12-04 21:30",
       "category": "RUGBY",
@@ -215,11 +190,9 @@
       "key_cw": "F6 42 45 7D 15 43 F1 49",
       "service_id": "F642-NICE",
       "quality": "HD",
-      "tuning_line": "Türksat 3A/4A/5B/6A ( 42E ) | 11245 V | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Türksat 3A/4A/5B/6A ( 42E ) | 11245 V | SR 7200"
     },
     {
-      "id": "1796409105-türksat 3a 4a 5b 6a -11149",
       "published_at_utc": "2026-12-04T18:31:45Z",
       "published_at_local": "2026-12-04 20:31",
       "category": "WATER_SPORTS",
@@ -234,11 +207,9 @@
       "key_cw": "4E 04 F7 49 07 C5 58 24",
       "service_id": "ITA633_A | ITA633_A",
       "quality": "HD",
-      "tuning_line": "Türksat 3A/4A/5B/6A ( 42E ) | 11149 V | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Türksat 3A/4A/5B/6A ( 42E ) | 11149 V | SR 7200"
     },
     {
-      "id": "1796409101-hotbird 13f 13g 13e-10838",
       "published_at_utc": "2026-12-04T18:31:41Z",
       "published_at_local": "2026-12-04 20:31",
       "category": "OTHER",
@@ -253,11 +224,9 @@
       "key_cw": "FF DD D1 AD 20 4E 01 6F",
       "service_id": "RBM TV",
       "quality": "4.2.0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 10838 V | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 10838 V | SR 7200"
     },
     {
-      "id": "1796409073-african football inc-12650",
       "published_at_utc": "2026-12-04T18:31:13Z",
       "published_at_local": "2026-12-04 20:31",
       "category": "AFRICAN_FOOTBALL",
@@ -272,11 +241,9 @@
       "key_cw": "13 78 F2 7D D0 7F 17 66",
       "service_id": "TDA V2-A",
       "quality": "hd | 4.2.0",
-      "tuning_line": "⚽ AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations & Other CAF) 10°E ,7°E etc..etc.. | 12650 H | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "⚽ AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations & Other CAF) 10°E ,7°E etc..etc.. | 12650 H | SR 7200"
     },
     {
-      "id": "1796409068-eutelsat 8 west b 8w-12691",
       "published_at_utc": "2026-12-04T18:31:08Z",
       "published_at_local": "2026-12-04 20:31",
       "category": "RUGBY",
@@ -291,11 +258,9 @@
       "key_cw": null,
       "service_id": null,
       "quality": null,
-      "tuning_line": "Eutelsat 8 West B ( 8W ) | 12691 V | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 8 West B ( 8W ) | 12691 V | SR 7200"
     },
     {
-      "id": "1796409065-eutelsat 16d 16e-12656",
       "published_at_utc": "2026-12-04T18:31:05Z",
       "published_at_local": "2026-12-04 20:31",
       "category": "RUGBY",
@@ -310,11 +275,9 @@
       "key_cw": "F5 11 45 4B 13 43 F1 47",
       "service_id": "LNR FR MTB/VAL",
       "quality": "4:2:0",
-      "tuning_line": "Eutelsat 16D ( 16E ) | 12656 V | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 16D ( 16E ) | 12656 V | SR 7200"
     },
     {
-      "id": "1796409061-eutelsat 16d 16e-12648",
       "published_at_utc": "2026-12-04T18:31:01Z",
       "published_at_local": "2026-12-04 20:31",
       "category": "RUGBY",
@@ -329,11 +292,9 @@
       "key_cw": "F5 09 45 43 14 43 F1 48",
       "service_id": "F-509 PRO D2 NEVERS",
       "quality": "4:2:0",
-      "tuning_line": "Eutelsat 16D ( 16E ) | 12648 V | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 16D ( 16E ) | 12648 V | SR 7200"
     },
     {
-      "id": "1796409058-türksat 3a 4a 5b 6a -11039",
       "published_at_utc": "2026-12-04T18:30:58Z",
       "published_at_local": "2026-12-04 20:30",
       "category": "RUGBY",
@@ -348,11 +309,9 @@
       "key_cw": "F5 10 45 4A 12 43 F1 46",
       "service_id": "PROD2 AURILLAC main",
       "quality": "HD",
-      "tuning_line": "Türksat 3A/4A/5B/6A ( 42E ) | 11039 V | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Türksat 3A/4A/5B/6A ( 42E ) | 11039 V | SR 7200"
     },
     {
-      "id": "1796409054-hotbird 13f 13g 13e-10838",
       "published_at_utc": "2026-12-04T18:30:54Z",
       "published_at_local": "2026-12-04 20:30",
       "category": "ENGLAND_FOOTBALL",
@@ -367,11 +326,9 @@
       "key_cw": "28 31 10 69 23 16 46 7F",
       "service_id": "ENC 5",
       "quality": "4:2:2",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 10838 H | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 10838 H | SR 7200"
     },
     {
-      "id": "1796409049-eutelsat 10b 10e-3905",
       "published_at_utc": "2026-12-04T18:30:49Z",
       "published_at_local": "2026-12-04 20:30",
       "category": "SPAIN_FOOTBALL",
@@ -386,11 +343,9 @@
       "key_cw": "D9 52 76 A1 6D F6 52 B5",
       "service_id": "SIGNAL 5 (IKOMG)",
       "quality": "4:2:0",
-      "tuning_line": "Eutelsat 10B ( 10E ) | 3905 H | SR 3749",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 10B ( 10E ) | 3905 H | SR 3749"
     },
     {
-      "id": "1796405548-eutelsat 16d 16e-10962",
       "published_at_utc": "2026-12-04T17:32:28Z",
       "published_at_local": "2026-12-04 19:32",
       "category": "OTHER",
@@ -405,11 +360,9 @@
       "key_cw": "B8 A2 E2 3C 5A AE 45 4D",
       "service_id": "Service 01 (Net 1)",
       "quality": "4:2:0",
-      "tuning_line": "Eutelsat 16D ( 16E ) | 10962 H | SR 3332",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 16D ( 16E ) | 10962 H | SR 3332"
     },
     {
-      "id": "1796405543-hellas sat 3 4 39e-11467",
       "published_at_utc": "2026-12-04T17:32:23Z",
       "published_at_local": "2026-12-04 19:32",
       "category": "AFRICAN_FOOTBALL",
@@ -424,11 +377,9 @@
       "key_cw": "20 00 20 40 00 20 00 20",
       "service_id": "dle East [WANA West Asia, North Africa inc UAE] Football (excluding Saudi Arabia/Morocco/Algeria/Egypt Leagues & Cups)",
       "quality": "4.2.0",
-      "tuning_line": "Hellas Sat 3/4 ( 39E ) | 11467 H | SR 5000",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Hellas Sat 3/4 ( 39E ) | 11467 H | SR 5000"
     },
     {
-      "id": "1796405525-asiasat 5 100 5e-3840",
       "published_at_utc": "2026-12-04T17:32:05Z",
       "published_at_local": "2026-12-04 19:32",
       "category": "SPAIN_FOOTBALL",
@@ -443,11 +394,9 @@
       "key_cw": "DA AF 8C 15 8A 2C 82 38",
       "service_id": "OVERON 1",
       "quality": "4:2:2",
-      "tuning_line": "AsiaSat 5 ( 100.5E ) | 3840 H | SR 30000",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "AsiaSat 5 ( 100.5E ) | 3840 H | SR 30000"
     },
     {
-      "id": "1796405520-hotbird 13f 13g 13e-11081",
       "published_at_utc": "2026-12-04T17:32:00Z",
       "published_at_local": "2026-12-04 19:32",
       "category": "TENNIS",
@@ -462,11 +411,9 @@
       "key_cw": "F4 88 CB 47 F5 BF 34 E8",
       "service_id": "TENNIS",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11081 H | SR 7199",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11081 H | SR 7199"
     },
     {
-      "id": "1796405515-hotbird 13f 13g 13e-10820",
       "published_at_utc": "2026-12-04T17:31:55Z",
       "published_at_local": "2026-12-04 19:31",
       "category": "HANDBALL",
@@ -481,11 +428,9 @@
       "key_cw": "FF AD D1 7D 20 4E 79 E7",
       "service_id": "PR-BRA SWE-GER",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 10820 V | SR 7199",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 10820 V | SR 7199"
     },
     {
-      "id": "1796405511-hotbird 13f 13g 13e-10847",
       "published_at_utc": "2026-12-04T17:31:51Z",
       "published_at_local": "2026-12-04 19:31",
       "category": "HANDBALL",
@@ -500,11 +445,9 @@
       "key_cw": "FF DC D1 AC 20 4E 79 E7",
       "service_id": "ITA-415 Main",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 10847 V | SR 7199",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 10847 V | SR 7199"
     },
     {
-      "id": "1796405506-eutelsat 7c 7e-12703",
       "published_at_utc": "2026-12-04T17:31:46Z",
       "published_at_local": "2026-12-04 19:31",
       "category": "FIFA_FOOTBALL",
@@ -519,11 +462,9 @@
       "key_cw": "04 AB 12 C1 CD 20 26 13",
       "service_id": "EPTV@DSNG001",
       "quality": "4.2.0",
-      "tuning_line": "Eutelsat 7C ( 7E ) | 12703 H | SR 4166",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 7C ( 7E ) | 12703 H | SR 4166"
     },
     {
-      "id": "1796406054-hotbird 13f 13g 13e-11058",
       "published_at_utc": "2026-12-04T17:40:54Z",
       "published_at_local": "2026-12-04 19:40",
       "category": "WRESTLING",
@@ -538,11 +479,9 @@
       "key_cw": "12 3C AA F8 14 22 A3 D9",
       "service_id": "IMG 1 EU",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11058 H | SR 7199",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11058 H | SR 7199"
     },
     {
-      "id": "1796405497-eutelsat 3b 3e-4010",
       "published_at_utc": "2026-12-04T17:31:37Z",
       "published_at_local": "2026-12-04 19:31",
       "category": "CRICKET",
@@ -557,11 +496,9 @@
       "key_cw": "8B AA 21 56 D2 A2 27 9B",
       "service_id": "ILT20 M leage",
       "quality": "4:2:0",
-      "tuning_line": "Eutelsat 3B ( 3E ) | 4010 V | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 3B ( 3E ) | 4010 V | SR 7200"
     },
     {
-      "id": "1796405492-asiasat 5 100 5e-4181",
       "published_at_utc": "2026-12-04T17:31:32Z",
       "published_at_local": "2026-12-04 19:31",
       "category": "MMA",
@@ -576,11 +513,9 @@
       "key_cw": "B4 6B B2 D1 29 AD 10 E6",
       "service_id": "X20-02 SDI Enc 2",
       "quality": "4:2:0 | SD",
-      "tuning_line": "AsiaSat 5 ( 100.5E ) | 4181 V | SR 7119",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "AsiaSat 5 ( 100.5E ) | 4181 V | SR 7119"
     },
     {
-      "id": "1796405488-asiasat 5 100 5e-4191",
       "published_at_utc": "2026-12-04T17:31:28Z",
       "published_at_local": "2026-12-04 19:31",
       "category": "MMA",
@@ -595,11 +530,9 @@
       "key_cw": "A3 6B A2 B0 29 BD 10 F6",
       "service_id": "ONE Fight 04/12 181",
       "quality": "4:2:0",
-      "tuning_line": "AsiaSat 5 ( 100.5E ) | 4191 V | SR 7119",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "AsiaSat 5 ( 100.5E ) | 4191 V | SR 7119"
     },
     {
-      "id": "1796405483-asiasat 5 100 5e-3966",
       "published_at_utc": "2026-12-04T17:31:23Z",
       "published_at_local": "2026-12-04 19:31",
       "category": "BOXING",
@@ -614,11 +547,9 @@
       "key_cw": "31 0A 46 81 3B 38 9C 0F",
       "service_id": "Zuffa Boxing",
       "quality": "4:2:0",
-      "tuning_line": "AsiaSat 5 ( 100.5E ) | 3966 V | SR 7500",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "AsiaSat 5 ( 100.5E ) | 3966 V | SR 7500"
     },
     {
-      "id": "1796405479-eutelsat 3b 3e-11082",
       "published_at_utc": "2026-12-04T17:31:19Z",
       "published_at_local": "2026-12-04 19:31",
       "category": "VOLLEYBALL",
@@ -633,11 +564,9 @@
       "key_cw": "15 5A B6 25 77 81 49 41",
       "service_id": "Grapefruit",
       "quality": "4.2.0",
-      "tuning_line": "Eutelsat 3B ( 3E ) | 11082 V | SR 3500",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 3B ( 3E ) | 11082 V | SR 3500"
     },
     {
-      "id": "1796405474-hotbird 13f 13g 13e-11088",
       "published_at_utc": "2026-12-04T17:31:14Z",
       "published_at_local": "2026-12-04 19:31",
       "category": "AFRICAN_FOOTBALL",
@@ -652,11 +581,9 @@
       "key_cw": "13 78 F2 7D D0 7F 17 66",
       "service_id": "Fi11_GNVE",
       "quality": "hd | 4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11088 V | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11088 V | SR 7200"
     },
     {
-      "id": "1796405470-eutelsat 3b 3e-11666",
       "published_at_utc": "2026-12-04T17:31:10Z",
       "published_at_local": "2026-12-04 19:31",
       "category": "AFRICAN_FOOTBALL",
@@ -671,11 +598,9 @@
       "key_cw": "E6 C6 96 42 5A 5F D7 90",
       "service_id": "MRC-008-LONGINES-BUC",
       "quality": "4:2:0",
-      "tuning_line": "Eutelsat 3B ( 3E ) | 11666 H | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 3B ( 3E ) | 11666 H | SR 7200"
     },
     {
-      "id": "1796405465-hotbird 13f 13g 13e-10847",
       "published_at_utc": "2026-12-04T17:31:05Z",
       "published_at_local": "2026-12-04 19:31",
       "category": "OTHER",
@@ -690,11 +615,9 @@
       "key_cw": "AB BA 20 85 26 12 04 3C",
       "service_id": "E 095 MAIN",
       "quality": "hd | 4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 10847 H | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 10847 H | SR 7200"
     },
     {
-      "id": "1796405459-asiasat 5 100 5e-4164",
       "published_at_utc": "2026-12-04T17:30:59Z",
       "published_at_local": "2026-12-04 19:30",
       "category": "OTHER",
@@ -709,11 +632,9 @@
       "key_cw": "FF DD D1 AD 20 4E 01 6F",
       "service_id": "GCUK Enc 08",
       "quality": "4:2:0",
-      "tuning_line": "AsiaSat 5 ( 100.5E ) | 4164 H | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "AsiaSat 5 ( 100.5E ) | 4164 H | SR 7200"
     },
     {
-      "id": "1796405459-eutelsat 16d 16e-10962",
       "published_at_utc": "2026-12-04T17:30:59Z",
       "published_at_local": "2026-12-04 19:30",
       "category": "OTHER",
@@ -728,11 +649,9 @@
       "key_cw": "B8 A2 E2 3C 5A AE 45 4D",
       "service_id": "Service 01 (Net 1)",
       "quality": "4:2:0",
-      "tuning_line": "Eutelsat 16D ( 16E ) | 10962 H | SR 3332",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 16D ( 16E ) | 10962 H | SR 3332"
     },
     {
-      "id": "1796405454-hotbird 13f 13g 13e-11058",
       "published_at_utc": "2026-12-04T17:30:54Z",
       "published_at_local": "2026-12-04 19:30",
       "category": "BASKETBALL",
@@ -747,11 +666,9 @@
       "key_cw": "2D 60 57 E4 BF D4 3A CD",
       "service_id": "EUROLEAGUE ROUND 15 MAIN",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11058 H | SR 7199",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11058 H | SR 7199"
     },
     {
-      "id": "1796405454-hellas sat 3 4 39e-11467",
       "published_at_utc": "2026-12-04T17:30:54Z",
       "published_at_local": "2026-12-04 19:30",
       "category": "AFRICAN_FOOTBALL",
@@ -766,11 +683,9 @@
       "key_cw": "20 00 20 40 00 20 00 20",
       "service_id": "dle East [WANA West Asia, North Africa inc UAE] Football (excluding Saudi Arabia/Morocco/Algeria/Egypt Leagues & Cups)",
       "quality": "4.2.0",
-      "tuning_line": "Hellas Sat 3/4 ( 39E ) | 11467 H | SR 5000",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Hellas Sat 3/4 ( 39E ) | 11467 H | SR 5000"
     },
     {
-      "id": "1796405451-astra 2e 2f 2g 28 2e-12702",
       "published_at_utc": "2026-12-04T17:30:51Z",
       "published_at_local": "2026-12-04 19:30",
       "category": "GERMAN_FOOTBALL",
@@ -785,11 +700,9 @@
       "key_cw": "04 12 DD F3 CB 68 54 87",
       "service_id": "D-361 Duisburg 3 Liga | rt1.tv",
       "quality": "HD",
-      "tuning_line": "Astra 2E/2F/2G ( 28.2E ) | 12702 V | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Astra 2E/2F/2G ( 28.2E ) | 12702 V | SR 7200"
     },
     {
-      "id": "1796405438-asiasat 5 100 5e-3840",
       "published_at_utc": "2026-12-04T17:30:38Z",
       "published_at_local": "2026-12-04 19:30",
       "category": "SPAIN_FOOTBALL",
@@ -804,11 +717,9 @@
       "key_cw": "DA AF 8C 15 8A 2C 82 38",
       "service_id": "OVERON 1",
       "quality": "4:2:2",
-      "tuning_line": "AsiaSat 5 ( 100.5E ) | 3840 H | SR 30000",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "AsiaSat 5 ( 100.5E ) | 3840 H | SR 30000"
     },
     {
-      "id": "1796405433-hotbird 13f 13g 13e-11081",
       "published_at_utc": "2026-12-04T17:30:33Z",
       "published_at_local": "2026-12-04 19:30",
       "category": "TENNIS",
@@ -823,11 +734,9 @@
       "key_cw": "F4 88 CB 47 F5 BF 34 E8",
       "service_id": "TENNIS",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11081 H | SR 7199",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11081 H | SR 7199"
     },
     {
-      "id": "1796405429-hotbird 13f 13g 13e-10820",
       "published_at_utc": "2026-12-04T17:30:29Z",
       "published_at_local": "2026-12-04 19:30",
       "category": "HANDBALL",
@@ -842,11 +751,9 @@
       "key_cw": "FF AD D1 7D 20 4E 79 E7",
       "service_id": "PR-BRA SWE-GER",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 10820 V | SR 7199",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 10820 V | SR 7199"
     },
     {
-      "id": "1796405425-hotbird 13f 13g 13e-10847",
       "published_at_utc": "2026-12-04T17:30:25Z",
       "published_at_local": "2026-12-04 19:30",
       "category": "HANDBALL",
@@ -861,11 +768,9 @@
       "key_cw": "FF DC D1 AC 20 4E 79 E7",
       "service_id": "ITA-415 Main",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 10847 V | SR 7199",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 10847 V | SR 7199"
     },
     {
-      "id": "1796405421-eutelsat 7c 7e-12703",
       "published_at_utc": "2026-12-04T17:30:21Z",
       "published_at_local": "2026-12-04 19:30",
       "category": "FIFA_FOOTBALL",
@@ -880,11 +785,9 @@
       "key_cw": "04 AB 12 C1 CD 20 26 13",
       "service_id": "EPTV@DSNG001",
       "quality": "4.2.0",
-      "tuning_line": "Eutelsat 7C ( 7E ) | 12703 H | SR 4166",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 7C ( 7E ) | 12703 H | SR 4166"
     },
     {
-      "id": "1796405417-hotbird 13f 13g 13e-11058",
       "published_at_utc": "2026-12-04T17:30:17Z",
       "published_at_local": "2026-12-04 19:30",
       "category": "WRESTLING",
@@ -899,11 +802,9 @@
       "key_cw": "12 3C AA F8 14 22 A3 D9",
       "service_id": "IMG 1 EU",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11058 H | SR 7199",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11058 H | SR 7199"
     },
     {
-      "id": "1796405413-eutelsat 3b 3e-4010",
       "published_at_utc": "2026-12-04T17:30:13Z",
       "published_at_local": "2026-12-04 19:30",
       "category": "CRICKET",
@@ -918,11 +819,9 @@
       "key_cw": "8B AA 21 56 D2 A2 27 9B",
       "service_id": "ILT20 M leage",
       "quality": "4:2:0",
-      "tuning_line": "Eutelsat 3B ( 3E ) | 4010 V | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 3B ( 3E ) | 4010 V | SR 7200"
     },
     {
-      "id": "1796405409-asiasat 5 100 5e-4181",
       "published_at_utc": "2026-12-04T17:30:09Z",
       "published_at_local": "2026-12-04 19:30",
       "category": "MMA",
@@ -937,11 +836,9 @@
       "key_cw": "B4 6B B2 D1 29 AD 10 E6",
       "service_id": "X20-02 SDI Enc 2",
       "quality": "4:2:0 | SD",
-      "tuning_line": "AsiaSat 5 ( 100.5E ) | 4181 V | SR 7119",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "AsiaSat 5 ( 100.5E ) | 4181 V | SR 7119"
     },
     {
-      "id": "1796405405-asiasat 5 100 5e-4191",
       "published_at_utc": "2026-12-04T17:30:05Z",
       "published_at_local": "2026-12-04 19:30",
       "category": "MMA",
@@ -956,11 +853,9 @@
       "key_cw": "A3 6B A2 B0 29 BD 10 F6",
       "service_id": "ONE Fight 04/12 181",
       "quality": "4:2:0",
-      "tuning_line": "AsiaSat 5 ( 100.5E ) | 4191 V | SR 7119",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "AsiaSat 5 ( 100.5E ) | 4191 V | SR 7119"
     },
     {
-      "id": "1796405401-asiasat 5 100 5e-3966",
       "published_at_utc": "2026-12-04T17:30:01Z",
       "published_at_local": "2026-12-04 19:30",
       "category": "BOXING",
@@ -975,11 +870,9 @@
       "key_cw": "31 0A 46 81 3B 38 9C 0F",
       "service_id": "Zuffa Boxing",
       "quality": "4:2:0",
-      "tuning_line": "AsiaSat 5 ( 100.5E ) | 3966 V | SR 7500",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "AsiaSat 5 ( 100.5E ) | 3966 V | SR 7500"
     },
     {
-      "id": "1796405397-eutelsat 3b 3e-11082",
       "published_at_utc": "2026-12-04T17:29:57Z",
       "published_at_local": "2026-12-04 19:29",
       "category": "VOLLEYBALL",
@@ -994,11 +887,9 @@
       "key_cw": "15 5A B6 25 77 81 49 41",
       "service_id": "Grapefruit",
       "quality": "4.2.0",
-      "tuning_line": "Eutelsat 3B ( 3E ) | 11082 V | SR 3500",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 3B ( 3E ) | 11082 V | SR 3500"
     },
     {
-      "id": "1796405392-hotbird 13f 13g 13e-11088",
       "published_at_utc": "2026-12-04T17:29:52Z",
       "published_at_local": "2026-12-04 19:29",
       "category": "AFRICAN_FOOTBALL",
@@ -1013,11 +904,9 @@
       "key_cw": "13 78 F2 7D D0 7F 17 66",
       "service_id": "Fi11_GNVE",
       "quality": "hd | 4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11088 V | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11088 V | SR 7200"
     },
     {
-      "id": "1796405389-eutelsat 3b 3e-11666",
       "published_at_utc": "2026-12-04T17:29:49Z",
       "published_at_local": "2026-12-04 19:29",
       "category": "AFRICAN_FOOTBALL",
@@ -1032,11 +921,9 @@
       "key_cw": "E6 C6 96 42 5A 5F D7 90",
       "service_id": "MRC-008-LONGINES-BUC",
       "quality": "4:2:0",
-      "tuning_line": "Eutelsat 3B ( 3E ) | 11666 H | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 3B ( 3E ) | 11666 H | SR 7200"
     },
     {
-      "id": "1796405384-hotbird 13f 13g 13e-10847",
       "published_at_utc": "2026-12-04T17:29:44Z",
       "published_at_local": "2026-12-04 19:29",
       "category": "OTHER",
@@ -1051,11 +938,9 @@
       "key_cw": "AB BA 20 85 26 12 04 3C",
       "service_id": "E 095 MAIN",
       "quality": "hd | 4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 10847 H | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 10847 H | SR 7200"
     },
     {
-      "id": "1796405380-asiasat 5 100 5e-4164",
       "published_at_utc": "2026-12-04T17:29:40Z",
       "published_at_local": "2026-12-04 19:29",
       "category": "OTHER",
@@ -1070,11 +955,9 @@
       "key_cw": "FF DD D1 AD 20 4E 01 6F",
       "service_id": "GCUK Enc 08",
       "quality": "4:2:0",
-      "tuning_line": "AsiaSat 5 ( 100.5E ) | 4164 H | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "AsiaSat 5 ( 100.5E ) | 4164 H | SR 7200"
     },
     {
-      "id": "1796405376-hotbird 13f 13g 13e-11058",
       "published_at_utc": "2026-12-04T17:29:36Z",
       "published_at_local": "2026-12-04 19:29",
       "category": "BASKETBALL",
@@ -1089,11 +972,9 @@
       "key_cw": "2D 60 57 E4 BF D4 3A CD",
       "service_id": "EUROLEAGUE ROUND 15 MAIN",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11058 H | SR 7199",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11058 H | SR 7199"
     },
     {
-      "id": "1796405372-astra 2e 2f 2g 28 2e-12702",
       "published_at_utc": "2026-12-04T17:29:32Z",
       "published_at_local": "2026-12-04 19:29",
       "category": "GERMAN_FOOTBALL",
@@ -1108,11 +989,9 @@
       "key_cw": "04 12 DD F3 CB 68 54 87",
       "service_id": "D-361 Duisburg 3 Liga | rt1.tv",
       "quality": "HD",
-      "tuning_line": "Astra 2E/2F/2G ( 28.2E ) | 12702 V | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Astra 2E/2F/2G ( 28.2E ) | 12702 V | SR 7200"
     },
     {
-      "id": "1796402343-eutelsat 3b 3e-11666",
       "published_at_utc": "2026-12-04T16:39:03Z",
       "published_at_local": "2026-12-04 18:39",
       "category": "AFRICAN_FOOTBALL",
@@ -1127,11 +1006,9 @@
       "key_cw": "E6 C6 96 42 5A 5F D7 90",
       "service_id": "MRC-008-LONGINES-BUC",
       "quality": "4:2:0",
-      "tuning_line": "Eutelsat 3B ( 3E ) | 11666 H | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 3B ( 3E ) | 11666 H | SR 7200"
     },
     {
-      "id": "1796402233-hotbird 13f 13g 13e-11081",
       "published_at_utc": "2026-12-04T16:37:13Z",
       "published_at_local": "2026-12-04 18:37",
       "category": "TENNIS",
@@ -1146,11 +1023,9 @@
       "key_cw": "F4 88 CB 47 F5 BF 34 E8",
       "service_id": "TENNIS",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11081 H | SR 7199",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11081 H | SR 7199"
     },
     {
-      "id": "1796402063-hotbird 13f 13g 13e-11058",
       "published_at_utc": "2026-12-04T16:34:23Z",
       "published_at_local": "2026-12-04 18:34",
       "category": "WRESTLING",
@@ -1165,11 +1040,9 @@
       "key_cw": "12 3C AA F8 14 22 A3 D9",
       "service_id": "IMG 1 EU",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11058 H | SR 7199",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11058 H | SR 7199"
     },
     {
-      "id": "1796401981-asiasat 5 100 5e-4181",
       "published_at_utc": "2026-12-04T16:33:01Z",
       "published_at_local": "2026-12-04 18:33",
       "category": "MMA",
@@ -1184,11 +1057,9 @@
       "key_cw": "B4 6B B2 D1 29 AD 10 E6",
       "service_id": "X20-02 SDI Enc 2",
       "quality": "4:2:0 | SD",
-      "tuning_line": "AsiaSat 5 ( 100.5E ) | 4181 V | SR 7119",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "AsiaSat 5 ( 100.5E ) | 4181 V | SR 7119"
     },
     {
-      "id": "1796398313-badr 4 5 6 7 26e-11132",
       "published_at_utc": "2026-12-04T15:31:53Z",
       "published_at_local": "2026-12-04 17:31",
       "category": "AFRICAN_FOOTBALL",
@@ -1203,11 +1074,9 @@
       "key_cw": "96 3A 59 29 69 11 C7 41",
       "service_id": "dle East [WANA West Asia, North Africa inc UAE] Football (excluding Saudi Arabia/Morocco/Algeria/Egypt Leagues & Cups)",
       "quality": "4:2:0",
-      "tuning_line": "Badr 4/5/6/7 ( 26E ) | 11132 V | SR 4400",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Badr 4/5/6/7 ( 26E ) | 11132 V | SR 4400"
     },
     {
-      "id": "1796398302-eutelsat 16d 16e-11600",
       "published_at_utc": "2026-12-04T15:31:42Z",
       "published_at_local": "2026-12-04 17:31",
       "category": "AFRICAN_FOOTBALL",
@@ -1222,11 +1091,9 @@
       "key_cw": null,
       "service_id": "dle East [WANA West Asia, North Africa inc UAE] Football (excluding Saudi Arabia/Morocco/Algeria/Egypt Leagues & Cups)",
       "quality": null,
-      "tuning_line": "Eutelsat 16D ( 16E ) | 11600 H | SR 3500",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 16D ( 16E ) | 11600 H | SR 3500"
     },
     {
-      "id": "1796398282-eutelsat 16d 16e-10976",
       "published_at_utc": "2026-12-04T15:31:22Z",
       "published_at_local": "2026-12-04 17:31",
       "category": "GERMAN_FOOTBALL",
@@ -1241,11 +1108,9 @@
       "key_cw": "20 25 AE F3 EA 52 02 3E",
       "service_id": "F4-1 4.5MH",
       "quality": "sd | 4:2:0",
-      "tuning_line": "Eutelsat 16D ( 16E ) | 10976 H | SR 3600",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 16D ( 16E ) | 10976 H | SR 3600"
     },
     {
-      "id": "1796398278-hotbird 13f 13g 13e-11636",
       "published_at_utc": "2026-12-04T15:31:18Z",
       "published_at_local": "2026-12-04 17:31",
       "category": "OTHER",
@@ -1260,11 +1125,9 @@
       "key_cw": "58 15 BA 27 94 C9 72 CF",
       "service_id": "Fi11_GNVE",
       "quality": "4:2:2",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11636 V | SR 8020",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11636 V | SR 8020"
     },
     {
-      "id": "1796398274-hotbird 13f 13g 13e-11615",
       "published_at_utc": "2026-12-04T15:31:14Z",
       "published_at_local": "2026-12-04 17:31",
       "category": "OTHER",
@@ -1279,11 +1142,9 @@
       "key_cw": "20 28 39 81 84 99 59 76",
       "service_id": "FIS Ski Wisla B",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11615 H | SR 9874",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11615 H | SR 9874"
     },
     {
-      "id": "1796398270-hotbird 13f 13g 13e-11590",
       "published_at_utc": "2026-12-04T15:31:10Z",
       "published_at_local": "2026-12-04 17:31",
       "category": "OTHER",
@@ -1298,11 +1159,9 @@
       "key_cw": "12 26 AC E4 BD 53 41 51",
       "service_id": "SLQ-008 MAIN",
       "quality": "4:2:2",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11590 H | SR 9874",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11590 H | SR 9874"
     },
     {
-      "id": "1796398266-english scotish wels-10984",
       "published_at_utc": "2026-12-04T15:31:06Z",
       "published_at_local": "2026-12-04 17:31",
       "category": "ENGLAND_FOOTBALL",
@@ -1317,11 +1176,9 @@
       "key_cw": "71 4C 16 D3 35 B2 0A F1",
       "service_id": "No Name",
       "quality": "4:2:0",
-      "tuning_line": "⚽ ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E, 23.5°E , 10°E, , 7°E , 100.5°E , 0.8°WEST | 10984 V | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "⚽ ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E, 23.5°E , 10°E, , 7°E , 100.5°E , 0.8°WEST | 10984 V | SR 7200"
     },
     {
-      "id": "1796398261-english scotish wels-10994",
       "published_at_utc": "2026-12-04T15:31:01Z",
       "published_at_local": "2026-12-04 17:31",
       "category": "ENGLAND_FOOTBALL",
@@ -1336,11 +1193,9 @@
       "key_cw": "71 4C 16 D3 35 B2 0A F1",
       "service_id": "No Name",
       "quality": "4:2:2",
-      "tuning_line": "⚽ ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E, 23.5°E , 10°E, , 7°E , 100.5°E , 0.8°WEST | 10994 V | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "⚽ ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E, 23.5°E , 10°E, , 7°E , 100.5°E , 0.8°WEST | 10994 V | SR 7200"
     },
     {
-      "id": "1796398257-astra 2e 2f 2g 28 2e-12525",
       "published_at_utc": "2026-12-04T15:30:57Z",
       "published_at_local": "2026-12-04 17:30",
       "category": "ENGLAND_FOOTBALL",
@@ -1355,11 +1210,9 @@
       "key_cw": "71 4C 16 D3 35 B2 0A F1",
       "service_id": "No Name",
       "quality": "4:2:2",
-      "tuning_line": "Astra 2E/2F/2G ( 28.2E ) | 12525 H | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Astra 2E/2F/2G ( 28.2E ) | 12525 H | SR 7200"
     },
     {
-      "id": "1796398254-astra 2e 2f 2g 28 2e-12511",
       "published_at_utc": "2026-12-04T15:30:54Z",
       "published_at_local": "2026-12-04 17:30",
       "category": "ENGLAND_FOOTBALL",
@@ -1374,11 +1227,9 @@
       "key_cw": "71 4C 16 D3 35 B2 0A F1",
       "service_id": "M11 UHD Main",
       "quality": "4:2:2 | HD",
-      "tuning_line": "Astra 2E/2F/2G ( 28.2E ) | 12511 H | SR 15000",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Astra 2E/2F/2G ( 28.2E ) | 12511 H | SR 15000"
     },
     {
-      "id": "1796398249-hotbird 13f 13g 13e-10829",
       "published_at_utc": "2026-12-04T15:30:49Z",
       "published_at_local": "2026-12-04 17:30",
       "category": "HANDBALL",
@@ -1393,11 +1244,9 @@
       "key_cw": "FF FF D1 CF 20 4E 79 E7",
       "service_id": "EHF BRNO",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 10829 V | SR 7199",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 10829 V | SR 7199"
     },
     {
-      "id": "1796394702-hotbird 13f 13g 13e-11637",
       "published_at_utc": "2026-12-04T14:31:42Z",
       "published_at_local": "2026-12-04 16:31",
       "category": "OTHER",
@@ -1412,11 +1261,9 @@
       "key_cw": "CD CB BE 56 4D 44 BD 4E",
       "service_id": "Fi19_GNVE",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11637 H | SR 7199",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11637 H | SR 7199"
     },
     {
-      "id": "1796394672-hotbird 13f 13g 13e-11629",
       "published_at_utc": "2026-12-04T14:31:12Z",
       "published_at_local": "2026-12-04 16:31",
       "category": "AFRICAN_FOOTBALL",
@@ -1431,11 +1278,9 @@
       "key_cw": "13 78 F2 7D D0 7F 17 66",
       "service_id": "Fi15_GNVE",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11629 V | SR 7199",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11629 V | SR 7199"
     },
     {
-      "id": "1796394667-hotbird 13f 13g 13e-12687",
       "published_at_utc": "2026-12-04T14:31:07Z",
       "published_at_local": "2026-12-04 16:31",
       "category": "BOXING",
@@ -1450,11 +1295,9 @@
       "key_cw": "31 0A 46 81 3B 38 9C 0F",
       "service_id": "ay, December 4, 2026",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 12687 H | SR 7500",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 12687 H | SR 7500"
     },
     {
-      "id": "1796394662-hotbird 13f 13g 13e-11628",
       "published_at_utc": "2026-12-04T14:31:02Z",
       "published_at_local": "2026-12-04 16:31",
       "category": "MMA",
@@ -1469,11 +1312,9 @@
       "key_cw": "A3 6B A2 B0 29 BD 10 F6",
       "service_id": "ay Fights 181 & The Inner Circle 41",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11628 H | SR 7119",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11628 H | SR 7119"
     },
     {
-      "id": "1796394659-hotbird 13f 13g 13e-11655",
       "published_at_utc": "2026-12-04T14:30:59Z",
       "published_at_local": "2026-12-04 16:30",
       "category": "MMA",
@@ -1488,11 +1329,9 @@
       "key_cw": "B4 6B B2 D1 29 AD 10 E6",
       "service_id": "ay Fights 181 & The Inner Circle 41",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11655 H | SR 7119",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11655 H | SR 7119"
     },
     {
-      "id": "1796394654-eutelsat 7c 7e-10970",
       "published_at_utc": "2026-12-04T14:30:54Z",
       "published_at_local": "2026-12-04 16:30",
       "category": "ENGLAND_FOOTBALL",
@@ -1507,11 +1346,9 @@
       "key_cw": "71 4C 16 D3 35 B2 0A F1",
       "service_id": "UKI1957 Sat B/U",
       "quality": "4:2:2",
-      "tuning_line": "Eutelsat 7C ( 7E ) | 10970 V | SR 15000",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 7C ( 7E ) | 10970 V | SR 15000"
     },
     {
-      "id": "1796394649-eutelsat 3c 3 1e-3795",
       "published_at_utc": "2026-12-04T14:30:49Z",
       "published_at_local": "2026-12-04 16:30",
       "category": "FIFA_FOOTBALL",
@@ -1526,11 +1363,9 @@
       "key_cw": "51 11 14 76 73 81 83 77",
       "service_id": "Mali vs Venezuela",
       "quality": "4:2:0",
-      "tuning_line": "Eutelsat 3C ( 3.1E ) | 3795 R | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 3C ( 3.1E ) | 3795 R | SR 7200"
     },
     {
-      "id": "1796383855-eutelsat 10b 10e-3890",
       "published_at_utc": "2026-12-04T11:30:55Z",
       "published_at_local": "2026-12-04 13:30",
       "category": "AFRICAN_FOOTBALL",
@@ -1545,11 +1380,9 @@
       "key_cw": "E6 C6 96 42 5A 5F D7 90",
       "service_id": "TAN004-MAIN",
       "quality": "4:2:0",
-      "tuning_line": "Eutelsat 10B ( 10E ) | 3890 L | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 10B ( 10E ) | 3890 L | SR 7200"
     },
     {
-      "id": "1796383849-eutelsat 10b 10e-3810",
       "published_at_utc": "2026-12-04T11:30:49Z",
       "published_at_local": "2026-12-04 13:30",
       "category": "UEFA_UCL_UEL",
@@ -1564,11 +1397,9 @@
       "key_cw": null,
       "service_id": ", Legends etc) Please state if 4:2:0 or 4:2:2",
       "quality": null,
-      "tuning_line": "Eutelsat 10B ( 10E ) | 3810 H | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 10B ( 10E ) | 3810 H | SR 7200"
     },
     {
-      "id": "1796380289-asiasat 5 100 5e-4115",
       "published_at_utc": "2026-12-04T10:31:29Z",
       "published_at_local": "2026-12-04 12:31",
       "category": "WATER_SPORTS",
@@ -1583,11 +1414,9 @@
       "key_cw": "32 14 CA 10 DB 1C 5D 54",
       "service_id": "eijing2026",
       "quality": "4:2:0",
-      "tuning_line": "AsiaSat 5 ( 100.5E ) | 4115 H | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "AsiaSat 5 ( 100.5E ) | 4115 H | SR 7200"
     },
     {
-      "id": "1796380286-hotbird 13f 13g 13e-11684",
       "published_at_utc": "2026-12-04T10:31:26Z",
       "published_at_local": "2026-12-04 12:31",
       "category": "WATER_SPORTS",
@@ -1602,11 +1431,9 @@
       "key_cw": "C0 D4 FF 93 BB A3 11 6F",
       "service_id": "eijing2026",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11684 H | SR 7199",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11684 H | SR 7199"
     },
     {
-      "id": "1796380282-eutelsat 16d 16e-11602",
       "published_at_utc": "2026-12-04T10:31:22Z",
       "published_at_local": "2026-12-04 12:31",
       "category": "AFRICAN_FOOTBALL",
@@ -1621,11 +1448,9 @@
       "key_cw": "B1 16 DF A6 BC CD FA 83",
       "service_id": "dle East [WANA West Asia, North Africa inc UAE] Football (excluding Saudi Arabia/Morocco/Algeria/Egypt Leagues & Cups)",
       "quality": "4.2.0",
-      "tuning_line": "Eutelsat 16D ( 16E ) | 11602 H | SR 3500",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "Eutelsat 16D ( 16E ) | 11602 H | SR 3500"
     },
     {
-      "id": "1796380253-hotbird 13f 13g 13e-11618",
       "published_at_utc": "2026-12-04T10:30:53Z",
       "published_at_local": "2026-12-04 12:30",
       "category": "OTHER",
@@ -1640,11 +1465,9 @@
       "key_cw": "98 EC F1 75 07 7A 78 F9",
       "service_id": "SWE-043 FIS NC TRONDHEIM",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11618 V | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11618 V | SR 7200"
     },
     {
-      "id": "1796380250-hotbird 13f 13g 13e-11609",
       "published_at_utc": "2026-12-04T10:30:50Z",
       "published_at_local": "2026-12-04 12:30",
       "category": "OTHER",
@@ -1659,11 +1482,9 @@
       "key_cw": "A7 0E F2 A7 4D 76 E1 A4",
       "service_id": "SWE-043 FIS CC TRONDHEIM",
       "quality": "4.2.0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11609 V | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11609 V | SR 7200"
     },
     {
-      "id": "1796372846-hotbird 13f 13g 13e-11619",
       "published_at_utc": "2026-12-04T08:27:26Z",
       "published_at_local": "2026-12-04 10:27",
       "category": "OTHER",
@@ -1678,11 +1499,9 @@
       "key_cw": "A7 0E F2 A7 4D 76 E1 A4",
       "service_id": "SWE-043 FIS CC TRONDHEIM",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11619 V | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11619 V | SR 7200"
     },
     {
-      "id": "1796372841-hotbird 13f 13g 13e-11058",
       "published_at_utc": "2026-12-04T08:27:21Z",
       "published_at_local": "2026-12-04 10:27",
       "category": "OTHER",
@@ -1697,11 +1516,9 @@
       "key_cw": "2D 60 57 E4 BF D4 3A CD",
       "service_id": "IMG 1 EU",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11058 H | SR 7200",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11058 H | SR 7200"
     },
     {
-      "id": "1796365899-hotbird 13f 13g 13e-11068",
       "published_at_utc": "2026-12-04T06:31:39Z",
       "published_at_local": "2026-12-04 08:31",
       "category": "MMA",
@@ -1716,11 +1533,9 @@
       "key_cw": "87 35 A3 5F 9C 09 87 2C",
       "service_id": "IMG 2 EU",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11068 H | SR 7199",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11068 H | SR 7199"
     },
     {
-      "id": "1796351475-hotbird 13f 13g 13e-11684",
       "published_at_utc": "2026-12-04T02:31:15Z",
       "published_at_local": "2026-12-04 04:31",
       "category": "WATER_SPORTS",
@@ -1735,11 +1550,9 @@
       "key_cw": "C0 D4 FF 93 BB A3 11 6F",
       "service_id": "eijing2026",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11684 H | SR 7199",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11684 H | SR 7199"
     },
     {
-      "id": "1796344260-hotbird 13f 13g 13e-11068",
       "published_at_utc": "2026-12-04T00:31:00Z",
       "published_at_local": "2026-12-04 02:31",
       "category": "OTHER",
@@ -1754,8 +1567,7 @@
       "key_cw": "87 35 A3 5F 9C 09 87 2C",
       "service_id": "IMG 2 EU",
       "quality": "4:2:0",
-      "tuning_line": "HotBird 13F/13G ( 13E ) | 11068 H | SR 7199",
-      "source": "https://t.me/pomfeed"
+      "tuning_line": "HotBird 13F/13G ( 13E ) | 11068 H | SR 7199"
     }
   ]
 }
