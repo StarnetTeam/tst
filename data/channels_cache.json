@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at_utc": "2026-12-04T21:55:57Z",
-    "count": 604,
-    "available": 183
+    "updated_at_utc": "2026-12-04T22:11:35Z",
+    "count": 664,
+    "available": 199
   },
   "channels": {
     "espn-deportes": {
@@ -13581,6 +13581,1259 @@
       ],
       "available": true,
       "checked_at": "2026-12-04T21:55:57Z"
+    },
+    "apple-tv-app": {
+      "name": "Apple TV (Anguilla, Antigua and…)",
+      "slug": "apple-tv-app",
+      "country": "",
+      "page": "https://www.livesoccertv.com/channels/apple-tv-app/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/apple-tv-app.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:09:36Z"
+    },
+    "nbc-sports": {
+      "name": "NBCSN",
+      "slug": "nbc-sports",
+      "country": "",
+      "page": "https://www.livesoccertv.com/channels/nbc-sports/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/nbc-sports.png",
+      "tunings": [
+        {
+          "position": "129.0°W",
+          "satellite": "Ciel 2",
+          "frequency": "12355",
+          "polarization": "L",
+          "symbol_rate": "21500",
+          "system": "DVB-S, 8PSK, MPEG-4, HD",
+          "encryption": "Nagravision",
+          "package": "Dish USA"
+        },
+        {
+          "position": "129.0°W",
+          "satellite": "Ciel 2",
+          "frequency": "12414",
+          "polarization": "L",
+          "symbol_rate": "21500",
+          "system": "DVB-S, 8PSK Turbo, MPEG-4, HD",
+          "encryption": "Nagravision",
+          "package": "Dish USA"
+        },
+        {
+          "position": "129.0°W",
+          "satellite": "Ciel 2",
+          "frequency": "12501",
+          "polarization": "L",
+          "symbol_rate": "21500",
+          "system": "DVB-S, 8PSK Turbo, MPEG-4, HD",
+          "encryption": "Nagravision",
+          "package": "Dish USA"
+        },
+        {
+          "position": "110.0°W",
+          "satellite": "Echostar 11",
+          "frequency": "12516",
+          "polarization": "R",
+          "symbol_rate": "21500",
+          "system": "DVB-S, 8PSK, MPEG-2",
+          "encryption": "Nagravision",
+          "package": "Dish USA"
+        },
+        {
+          "position": "61.5°W",
+          "satellite": "Echostar 16",
+          "frequency": "12355",
+          "polarization": "L",
+          "symbol_rate": "21500",
+          "system": "DVB-S, 8PSK, MPEG-4, HD",
+          "encryption": "Nagravision",
+          "package": "Dish USA"
+        },
+        {
+          "position": "125.0°W",
+          "satellite": "Galaxy 14",
+          "frequency": "3780",
+          "polarization": "V",
+          "symbol_rate": "30000",
+          "system": "DVB-S2, 8PSK, MPEG-4, HD",
+          "encryption": "PowerVu",
+          "package": ""
+        },
+        {
+          "position": "91.0°W",
+          "satellite": "Galaxy 17",
+          "frequency": "3840",
+          "polarization": "H",
+          "symbol_rate": "29270",
+          "system": "DVB-S, MPEG-2",
+          "encryption": "PowerVu",
+          "package": ""
+        },
+        {
+          "position": "105.0°W",
+          "satellite": "SES 11",
+          "frequency": "3980",
+          "polarization": "H",
+          "symbol_rate": "30000",
+          "system": "DVB-S2, 8PSK, MPEG-2",
+          "encryption": "Digicipher",
+          "package": "HITS Quantum"
+        }
+      ],
+      "tuning_lines": [
+        "Ciel 2 (129.0°W) | 12355 L | SR 21500",
+        "Ciel 2 (129.0°W) | 12414 L | SR 21500",
+        "Ciel 2 (129.0°W) | 12501 L | SR 21500",
+        "Echostar 11 (110.0°W) | 12516 R | SR 21500",
+        "Echostar 16 (61.5°W) | 12355 L | SR 21500",
+        "Galaxy 14 (125.0°W) | 3780 V | SR 30000",
+        "Galaxy 17 (91.0°W) | 3840 H | SR 29270",
+        "SES 11 (105.0°W) | 3980 H | SR 30000"
+      ],
+      "available": true,
+      "checked_at": "2026-12-04T22:09:38Z"
+    },
+    "sirius-xm": {
+      "name": "SiriusXM FC",
+      "slug": "sirius-xm",
+      "country": "",
+      "page": "https://www.livesoccertv.com/channels/sirius-xm/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/sirius-xm.gif",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:09:39Z"
+    },
+    "bein-4-k-arabia": {
+      "name": "beIN 4K Arabia",
+      "slug": "bein-4-k-arabia",
+      "country": "algeria",
+      "page": "https://www.livesoccertv.com/channels/bein-4-k-arabia/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/bein-4-k-arabia.png",
+      "tunings": [
+        {
+          "position": "25.5°E",
+          "satellite": "Es'hail 1",
+          "frequency": "11180",
+          "polarization": "V",
+          "symbol_rate": "27500",
+          "system": "DVB-S2, 8PSK, HEVC, UHD",
+          "encryption": "Irdeto, Videoguard",
+          "package": ""
+        }
+      ],
+      "tuning_lines": [
+        "Es'hail 1 (25.5°E) | 11180 V | SR 27500"
+      ],
+      "available": true,
+      "checked_at": "2026-12-04T22:09:42Z"
+    },
+    "canal-plus": {
+      "name": "Canal+ France",
+      "slug": "canal-plus",
+      "country": "andorra",
+      "page": "https://www.livesoccertv.com/channels/canal-plus/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/canal-plus.png",
+      "tunings": [
+        {
+          "position": "19.2°E",
+          "satellite": "Astra 1M",
+          "frequency": "12012",
+          "polarization": "V",
+          "symbol_rate": "29700",
+          "system": "DVB-S2, 8PSK, MPEG-4, HD",
+          "encryption": "Nagravision, Viaccess",
+          "package": ""
+        },
+        {
+          "position": "19.2°E",
+          "satellite": "Astra 1N",
+          "frequency": "12324",
+          "polarization": "V",
+          "symbol_rate": "29700",
+          "system": "DVB-S2, 8PSK, HEVC, UHD 4K",
+          "encryption": "Nagravision",
+          "package": ""
+        },
+        {
+          "position": "5.0°W",
+          "satellite": "Eutelsat 5 West B",
+          "frequency": "12648",
+          "polarization": "V",
+          "symbol_rate": "29500",
+          "system": "DVB-S2, 8PSK, MPEG-4, HD 1080",
+          "encryption": "",
+          "package": ""
+        }
+      ],
+      "tuning_lines": [
+        "Astra 1M (19.2°E) | 12012 V | SR 29700",
+        "Astra 1N (19.2°E) | 12324 V | SR 29700",
+        "Eutelsat 5 West B (5.0°W) | 12648 V | SR 29500"
+      ],
+      "available": true,
+      "checked_at": "2026-12-04T22:09:43Z"
+    },
+    "canalplus-foot": {
+      "name": "Canal+ Foot",
+      "slug": "canalplus-foot",
+      "country": "andorra",
+      "page": "https://www.livesoccertv.com/channels/canalplus-foot/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/canalplus-foot.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:09:46Z"
+    },
+    "canalplus-live-6-fr": {
+      "name": "Canal+ Live 6",
+      "slug": "canalplus-live-6-fr",
+      "country": "andorra",
+      "page": "https://www.livesoccertv.com/channels/canalplus-live-6-fr/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/canalplus-live-6-fr.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:09:49Z"
+    },
+    "espn-sur": {
+      "name": "ESPN Argentina",
+      "slug": "espn-sur",
+      "country": "argentina",
+      "page": "https://www.livesoccertv.com/channels/espn-sur/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/espn-sur.gif",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:09:49Z"
+    },
+    "sky-sport-premier-league-de": {
+      "name": "Sky Sport Premier League",
+      "slug": "sky-sport-premier-league-de",
+      "country": "austria",
+      "page": "https://www.livesoccertv.com/channels/sky-sport-premier-league-de/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/sky-sport-premier-league-de.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:09:52Z"
+    },
+    "tvnet-azerbaijan": {
+      "name": "TV NET",
+      "slug": "tvnet-azerbaijan",
+      "country": "azerbaijan",
+      "page": "https://www.livesoccertv.com/channels/tvnet-azerbaijan/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/tvnet-azerbaijan.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:09:55Z"
+    },
+    "star-sports-select-hd-1": {
+      "name": "Star Sports Select HD1",
+      "slug": "star-sports-select-hd-1",
+      "country": "bangladesh",
+      "page": "https://www.livesoccertv.com/channels/star-sports-select-hd-1/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/star-sports-select-hd-1.png",
+      "tunings": [
+        {
+          "position": "83.0°E",
+          "satellite": "G-SAT 10",
+          "frequency": "11470",
+          "polarization": "V",
+          "symbol_rate": "32720",
+          "system": "DVB-S2, 8PSK, MPEG-4, HD",
+          "encryption": "Videoguard",
+          "package": ""
+        }
+      ],
+      "tuning_lines": [
+        "G-SAT 10 (83.0°E) | 11470 V | SR 32720"
+      ],
+      "available": true,
+      "checked_at": "2026-12-04T22:09:55Z"
+    },
+    "star-sports-3-asia": {
+      "name": "Star Sports 3 Asia",
+      "slug": "star-sports-3-asia",
+      "country": "bangladesh",
+      "page": "https://www.livesoccertv.com/channels/star-sports-3-asia/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/star-sports-3-asia.png",
+      "tunings": [
+        {
+          "position": "65.0°E",
+          "satellite": "Amos 4",
+          "frequency": "11235",
+          "polarization": "V",
+          "symbol_rate": "45000",
+          "system": "DVB-S2, QPSK, MPEG-4",
+          "encryption": "Conax, Latens, Verimatrix",
+          "package": ""
+        },
+        {
+          "position": "105.5°E",
+          "satellite": "Asiasat 7",
+          "frequency": "3980",
+          "polarization": "V",
+          "symbol_rate": "28100",
+          "system": "DVB-S2, 8PSK, MPEG-4",
+          "encryption": "Videoguard",
+          "package": ""
+        },
+        {
+          "position": "119.1°E",
+          "satellite": "Bangabandhu-1",
+          "frequency": "10845",
+          "polarization": "V",
+          "symbol_rate": "30000",
+          "system": "DVB-S2, 8PSK, MPEG-4",
+          "encryption": "Irdeto",
+          "package": ""
+        },
+        {
+          "position": "83.0°E",
+          "satellite": "G-SAT 10",
+          "frequency": "11670",
+          "polarization": "V",
+          "symbol_rate": "32720",
+          "system": "DVB-S2, 8PSK, MPEG-4",
+          "encryption": "Irdeto, Videoguard",
+          "package": ""
+        },
+        {
+          "position": "83.0°E",
+          "satellite": "G_SAT 30",
+          "frequency": "11590",
+          "polarization": "H",
+          "symbol_rate": "32720",
+          "system": "DVB-S2, 8PSK, MPEG-4",
+          "encryption": "Irdeto, Videoguard",
+          "package": ""
+        }
+      ],
+      "tuning_lines": [
+        "Amos 4 (65.0°E) | 11235 V | SR 45000",
+        "Asiasat 7 (105.5°E) | 3980 V | SR 28100",
+        "Bangabandhu-1 (119.1°E) | 10845 V | SR 30000",
+        "G-SAT 10 (83.0°E) | 11670 V | SR 32720",
+        "G_SAT 30 (83.0°E) | 11590 H | SR 32720"
+      ],
+      "available": true,
+      "checked_at": "2026-12-04T22:09:58Z"
+    },
+    "toffee-live": {
+      "name": "Toffee Live",
+      "slug": "toffee-live",
+      "country": "bangladesh",
+      "page": "https://www.livesoccertv.com/channels/toffee-live/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/toffee-live.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:09:59Z"
+    },
+    "myco": {
+      "name": "myco",
+      "slug": "myco",
+      "country": "bangladesh",
+      "page": "https://www.livesoccertv.com/channels/myco/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/myco.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:10:01Z"
+    },
+    "max-norte": {
+      "name": "Max",
+      "slug": "max-norte",
+      "country": "belize",
+      "page": "https://www.livesoccertv.com/channels/max-norte/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/max-norte.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:10:04Z"
+    },
+    "canal-plus-foot-africa": {
+      "name": "Canal+",
+      "slug": "canal-plus-foot-africa",
+      "country": "benin",
+      "page": "https://www.livesoccertv.com/channels/canal-plus-foot-africa/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/canal-plus-foot-africa.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:10:05Z"
+    },
+    "espn-brasil": {
+      "name": "ESPN Brazil",
+      "slug": "espn-brasil",
+      "country": "brazil",
+      "page": "https://www.livesoccertv.com/channels/espn-brasil/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/espn-brasil.png",
+      "tunings": [
+        {
+          "position": "61.0°W",
+          "satellite": "Amazonas 2",
+          "frequency": "11222",
+          "polarization": "V",
+          "symbol_rate": "30000",
+          "system": "DVB-S2, 8PSK, MPEG-4, HD",
+          "encryption": "Nagravision",
+          "package": ""
+        },
+        {
+          "position": "61.0°W",
+          "satellite": "Amazonas 3",
+          "frequency": "11015",
+          "polarization": "H",
+          "symbol_rate": "28880",
+          "system": "DVB-S, MPEG-2",
+          "encryption": "Nagravision",
+          "package": ""
+        },
+        {
+          "position": "89.0°W",
+          "satellite": "Galaxy 28",
+          "frequency": "11960",
+          "polarization": "H",
+          "symbol_rate": "28800",
+          "system": "DVB-S, MPEG-2",
+          "encryption": "Verimatrix (B)",
+          "package": ""
+        },
+        {
+          "position": "40.5°W",
+          "satellite": "SES 6",
+          "frequency": "3980",
+          "polarization": "L",
+          "symbol_rate": "21600",
+          "system": "DVB-S2, 8PSK, MPEG-4, HD",
+          "encryption": "Irdeto, PowerVu",
+          "package": ""
+        },
+        {
+          "position": "40.5°W",
+          "satellite": "SES 6",
+          "frequency": "11560",
+          "polarization": "V",
+          "symbol_rate": "30000",
+          "system": "DVB-S2, 8PSK, MPEG-4, HD",
+          "encryption": "Videoguard",
+          "package": ""
+        },
+        {
+          "position": "40.5°W",
+          "satellite": "SES 6",
+          "frequency": "11764",
+          "polarization": "V",
+          "symbol_rate": "22500",
+          "system": "DVB-S2, 8PSK, MPEG-4, HD",
+          "encryption": "Videoguard",
+          "package": ""
+        },
+        {
+          "position": "70.0°W",
+          "satellite": "Star One C2",
+          "frequency": "11780",
+          "polarization": "H",
+          "symbol_rate": "29890",
+          "system": "DVB-S, MPEG-2",
+          "encryption": "Nagravision",
+          "package": ""
+        },
+        {
+          "position": "70.0°W",
+          "satellite": "Star One C2",
+          "frequency": "11960",
+          "polarization": "V",
+          "symbol_rate": "29900",
+          "system": "DVB-S2, HD",
+          "encryption": "Nagravision",
+          "package": ""
+        }
+      ],
+      "tuning_lines": [
+        "Amazonas 2 (61.0°W) | 11222 V | SR 30000",
+        "Amazonas 3 (61.0°W) | 11015 H | SR 28880",
+        "Galaxy 28 (89.0°W) | 11960 H | SR 28800",
+        "SES 6 (40.5°W) | 3980 L | SR 21600",
+        "SES 6 (40.5°W) | 11560 V | SR 30000",
+        "SES 6 (40.5°W) | 11764 V | SR 22500",
+        "Star One C2 (70.0°W) | 11780 H | SR 29890",
+        "Star One C2 (70.0°W) | 11960 V | SR 29900"
+      ],
+      "available": true,
+      "checked_at": "2026-12-04T22:10:08Z"
+    },
+    "astro": {
+      "name": "Astro Premier League",
+      "slug": "astro",
+      "country": "brunei darussalam",
+      "page": "https://www.livesoccertv.com/channels/astro/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/astro.png",
+      "tunings": [
+        {
+          "position": "91.5°E",
+          "satellite": "Measat 3",
+          "frequency": "11182",
+          "polarization": "V",
+          "symbol_rate": "30000",
+          "system": "DVB-S2, 8PSK, MPEG-4, HD",
+          "encryption": "Videoguard",
+          "package": ""
+        },
+        {
+          "position": "91.5°E",
+          "satellite": "Measat 3",
+          "frequency": "11602",
+          "polarization": "V",
+          "symbol_rate": "30000",
+          "system": "DVB-S, MPEG-2",
+          "encryption": "Videoguard",
+          "package": ""
+        }
+      ],
+      "tuning_lines": [
+        "Measat 3 (91.5°E) | 11182 V | SR 30000",
+        "Measat 3 (91.5°E) | 11602 V | SR 30000"
+      ],
+      "available": true,
+      "checked_at": "2026-12-04T22:10:10Z"
+    },
+    "astro-grandstand": {
+      "name": "Astro Grandstand",
+      "slug": "astro-grandstand",
+      "country": "brunei darussalam",
+      "page": "https://www.livesoccertv.com/channels/astro-grandstand/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/astro-grandstand.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:10:11Z"
+    },
+    "espn-chile": {
+      "name": "ESPN Chile",
+      "slug": "espn-chile",
+      "country": "chile",
+      "page": "https://www.livesoccertv.com/channels/espn-chile/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/espn-chile.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:10:14Z"
+    },
+    "elta-sports-s-taiwan": {
+      "name": "ELTA Sports 2",
+      "slug": "elta-sports-s-taiwan",
+      "country": "chinese taipei",
+      "page": "https://www.livesoccertv.com/channels/elta-sports-s-taiwan/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/elta-sports-s-taiwan.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:10:17Z"
+    },
+    "sky-sport-8-nz": {
+      "name": "Sky Sport Premier League",
+      "slug": "sky-sport-8-nz",
+      "country": "cocos islands",
+      "page": "https://www.livesoccertv.com/channels/sky-sport-8-nz/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/sky-sport-8-nz.png",
+      "tunings": [
+        {
+          "position": "160.0°E",
+          "satellite": "Optus D1",
+          "frequency": "12295",
+          "polarization": "H",
+          "symbol_rate": "22500",
+          "system": "DVB-S2, 8PSK, MPEG-4, HD",
+          "encryption": "Videoguard",
+          "package": ""
+        }
+      ],
+      "tuning_lines": [
+        "Optus D1 (160.0°E) | 12295 H | SR 22500"
+      ],
+      "available": true,
+      "checked_at": "2026-12-04T22:10:17Z"
+    },
+    "teletica-canal-7-costa-rica": {
+      "name": "Teletica Canal 7",
+      "slug": "teletica-canal-7-costa-rica",
+      "country": "costa rica",
+      "page": "https://www.livesoccertv.com/channels/teletica-canal-7-costa-rica/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/teletica-canal-7-costa-rica.jpg",
+      "tunings": [
+        {
+          "position": "43.1°W",
+          "satellite": "Intelsat 11",
+          "frequency": "3826",
+          "polarization": "V",
+          "symbol_rate": "3750",
+          "system": "DVB-S2, QPSK, HEVC, HD",
+          "encryption": "Xcrypt",
+          "package": ""
+        },
+        {
+          "position": "70.0°W",
+          "satellite": "Star One C4",
+          "frequency": "11090",
+          "polarization": "V",
+          "symbol_rate": "27900",
+          "system": "DVB-S2, 8PSK, MPEG-4",
+          "encryption": "Nagravision",
+          "package": ""
+        }
+      ],
+      "tuning_lines": [
+        "Intelsat 11 (43.1°W) | 3826 V | SR 3750",
+        "Star One C4 (70.0°W) | 11090 V | SR 27900"
+      ],
+      "available": true,
+      "checked_at": "2026-12-04T22:10:20Z"
+    },
+    "cytavision-sports-3-cyprus": {
+      "name": "Cytavision Sports 3",
+      "slug": "cytavision-sports-3-cyprus",
+      "country": "cyprus",
+      "page": "https://www.livesoccertv.com/channels/cytavision-sports-3-cyprus/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/cytavision-sports-3-cyprus.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:10:23Z"
+    },
+    "skylink": {
+      "name": "Skylink",
+      "slug": "skylink",
+      "country": "czech republic",
+      "page": "https://www.livesoccertv.com/channels/skylink/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/skylink.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:10:23Z"
+    },
+    "canalplus-sport-cz": {
+      "name": "Canal+ Sport",
+      "slug": "canalplus-sport-cz",
+      "country": "czech republic",
+      "page": "https://www.livesoccertv.com/channels/canalplus-sport-cz/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/canalplus-sport-cz.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:10:26Z"
+    },
+    "amazon-prime-videodk": {
+      "name": "Amazon Prime Video",
+      "slug": "amazon-prime-videodk",
+      "country": "denmark",
+      "page": "https://www.livesoccertv.com/channels/amazon-prime-videodk/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/amazon-prime-videodk.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:10:27Z"
+    },
+    "canal-4-el-salvador": {
+      "name": "Canal 4 El Salvador",
+      "slug": "canal-4-el-salvador",
+      "country": "el salvador",
+      "page": "https://www.livesoccertv.com/channels/canal-4-el-salvador/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/canal-4-el-salvador.gif",
+      "tunings": [
+        {
+          "position": "116.8°W",
+          "satellite": "Eutelsat 117 West A",
+          "frequency": "12080",
+          "polarization": "H",
+          "symbol_rate": "30000",
+          "system": "DVB-S, MPEG-2",
+          "encryption": "Conax",
+          "package": ""
+        },
+        {
+          "position": "70.0°W",
+          "satellite": "Star One C4",
+          "frequency": "11130",
+          "polarization": "V",
+          "symbol_rate": "27900",
+          "system": "DVB-S2, 8PSK, MPEG-4",
+          "encryption": "Nagravision",
+          "package": ""
+        }
+      ],
+      "tuning_lines": [
+        "Eutelsat 117 West A (116.8°W) | 12080 H | SR 30000",
+        "Star One C4 (70.0°W) | 11130 V | SR 27900"
+      ],
+      "available": true,
+      "checked_at": "2026-12-04T22:10:29Z"
+    },
+    "tcs-go": {
+      "name": "TCS GO",
+      "slug": "tcs-go",
+      "country": "el salvador",
+      "page": "https://www.livesoccertv.com/channels/tcs-go/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/tcs-go.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:10:32Z"
+    },
+    "talksportradio": {
+      "name": "TalkSport Radio UK",
+      "slug": "talksportradio",
+      "country": "great britain",
+      "page": "https://www.livesoccertv.com/channels/talksportradio/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/talksportradio.png",
+      "tunings": [
+        {
+          "position": "28.5°E",
+          "satellite": "Astra 2E",
+          "frequency": "10906",
+          "polarization": "V",
+          "symbol_rate": "22000",
+          "system": "DVB-S",
+          "encryption": "",
+          "package": ""
+        },
+        {
+          "position": "10.0°E",
+          "satellite": "Eutelsat 10A",
+          "frequency": "11221",
+          "polarization": "V",
+          "symbol_rate": "30000",
+          "system": "DVB-S2, QPSK",
+          "encryption": "Irdeto",
+          "package": ""
+        }
+      ],
+      "tuning_lines": [
+        "Astra 2E (28.5°E) | 10906 V | SR 22000",
+        "Eutelsat 10A (10.0°E) | 11221 V | SR 30000"
+      ],
+      "available": true,
+      "checked_at": "2026-12-04T22:10:33Z"
+    },
+    "nova-sports-premier-league": {
+      "name": "Nova Sports Premier League",
+      "slug": "nova-sports-premier-league",
+      "country": "greece",
+      "page": "https://www.livesoccertv.com/channels/nova-sports-premier-league/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/nova-sports-premier-league.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:10:35Z"
+    },
+    "telecadena-7-y-4": {
+      "name": "Telecadena 7 y 4",
+      "slug": "telecadena-7-y-4",
+      "country": "honduras",
+      "page": "https://www.livesoccertv.com/channels/telecadena-7-y-4/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/telecadena-7-y-4.png",
+      "tunings": [
+        {
+          "position": "45.0°W",
+          "satellite": "Intelsat 14",
+          "frequency": "3866",
+          "polarization": "V",
+          "symbol_rate": "10073",
+          "system": "DVB-S, MPEG-2",
+          "encryption": "",
+          "package": ""
+        },
+        {
+          "position": "70.0°W",
+          "satellite": "Star One C4",
+          "frequency": "11130",
+          "polarization": "V",
+          "symbol_rate": "27900",
+          "system": "DVB-S2, 8PSK, MPEG-4",
+          "encryption": "Nagravision",
+          "package": ""
+        }
+      ],
+      "tuning_lines": [
+        "Intelsat 14 (45.0°W) | 3866 V | SR 10073",
+        "Star One C4 (70.0°W) | 11130 V | SR 27900"
+      ],
+      "available": true,
+      "checked_at": "2026-12-04T22:10:38Z"
+    },
+    "620-pltv-hong-kong": {
+      "name": "620 Now Premier League TV",
+      "slug": "620-pltv-hong-kong",
+      "country": "hong kong",
+      "page": "https://www.livesoccertv.com/channels/620-pltv-hong-kong/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/620-pltv-hong-kong.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:10:39Z"
+    },
+    "now-621-hong-kong": {
+      "name": "621 Now Premier League 1",
+      "slug": "now-621-hong-kong",
+      "country": "hong kong",
+      "page": "https://www.livesoccertv.com/channels/now-621-hong-kong/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/now-621-hong-kong.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:10:42Z"
+    },
+    "stod-2-sport-iceland": {
+      "name": "SÝN Sport",
+      "slug": "stod-2-sport-iceland",
+      "country": "iceland",
+      "page": "https://www.livesoccertv.com/channels/stod-2-sport-iceland/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/stod-2-sport-iceland.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:10:45Z"
+    },
+    "hotstar": {
+      "name": "JioHotstar",
+      "slug": "hotstar",
+      "country": "india",
+      "page": "https://www.livesoccertv.com/channels/hotstar/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/hotstar.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:10:45Z"
+    },
+    "star-sports-select-1-india": {
+      "name": "Star Sports Select 1",
+      "slug": "star-sports-select-1-india",
+      "country": "india",
+      "page": "https://www.livesoccertv.com/channels/star-sports-select-1-india/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/star-sports-select-1-india.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:10:48Z"
+    },
+    "supersport-kosova-3": {
+      "name": "SuperSport Kosova 3",
+      "slug": "supersport-kosova-3",
+      "country": "kosovo",
+      "page": "https://www.livesoccertv.com/channels/supersport-kosova-3/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/supersport-kosova-3.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:10:51Z"
+    },
+    "artmotion": {
+      "name": "ArtMotion",
+      "slug": "artmotion",
+      "country": "kosovo",
+      "page": "https://www.livesoccertv.com/channels/artmotion/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/artmotion.jpg",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:10:54Z"
+    },
+    "arena-1-premium": {
+      "name": "Arena 1 Premium",
+      "slug": "arena-1-premium",
+      "country": "kosovo",
+      "page": "https://www.livesoccertv.com/channels/arena-1-premium/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/arena-1-premium.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:10:56Z"
+    },
+    "melita-sports-2-malta": {
+      "name": "TSN2 Malta",
+      "slug": "melita-sports-2-malta",
+      "country": "malta",
+      "page": "https://www.livesoccertv.com/channels/melita-sports-2-malta/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/melita-sports-2-malta.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:10:57Z"
+    },
+    "hbo-max": {
+      "name": "Max Mexico",
+      "slug": "hbo-max",
+      "country": "mexico",
+      "page": "https://www.livesoccertv.com/channels/hbo-max/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/hbo-max.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:11:00Z"
+    },
+    "kantipur-max": {
+      "name": "Kantipur Max",
+      "slug": "kantipur-max",
+      "country": "nepal",
+      "page": "https://www.livesoccertv.com/channels/kantipur-max/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/kantipur-max.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:11:02Z"
+    },
+    "v-sport-premier-league": {
+      "name": "V Sport Premier League",
+      "slug": "v-sport-premier-league",
+      "country": "norway",
+      "page": "https://www.livesoccertv.com/channels/v-sport-premier-league/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/v-sport-premier-league.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:11:03Z"
+    },
+    "setanta-sportph": {
+      "name": "Setanta Sports Philippine",
+      "slug": "setanta-sportph",
+      "country": "philippines",
+      "page": "https://www.livesoccertv.com/channels/setanta-sportph/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/setanta-sportph.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:11:06Z"
+    },
+    "canalplus-extra-1pl": {
+      "name": "Canal+ Extra 1",
+      "slug": "canalplus-extra-1pl",
+      "country": "poland",
+      "page": "https://www.livesoccertv.com/channels/canalplus-extra-1pl/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/canalplus-extra-1pl.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:11:09Z"
+    },
+    "221-hub-premier-1": {
+      "name": "221 Hub Premier 1",
+      "slug": "221-hub-premier-1",
+      "country": "singapore",
+      "page": "https://www.livesoccertv.com/channels/221-hub-premier-1/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/221-hub-premier-1.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:11:09Z"
+    },
+    "dazn-1-spain": {
+      "name": "DAZN1 Spain",
+      "slug": "dazn-1-spain",
+      "country": "spain",
+      "page": "https://www.livesoccertv.com/channels/dazn-1-spain/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/dazn-1-spain.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:11:12Z"
+    },
+    "movistar-plusplus": {
+      "name": "Movistar Plus+",
+      "slug": "movistar-plusplus",
+      "country": "spain",
+      "page": "https://www.livesoccertv.com/channels/movistar-plusplus/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/movistar-plusplus.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:11:15Z"
+    },
+    "dialog-tv": {
+      "name": "Dialog TV",
+      "slug": "dialog-tv",
+      "country": "sri lanka",
+      "page": "https://www.livesoccertv.com/channels/dialog-tv/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/dialog-tv.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:11:15Z"
+    },
+    "bein-sports-3-turkey": {
+      "name": "beIN Sports 3 Turkey",
+      "slug": "bein-sports-3-turkey",
+      "country": "turkey",
+      "page": "https://www.livesoccertv.com/channels/bein-sports-3-turkey/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/bein-sports-3-turkey.png",
+      "tunings": [
+        {
+          "position": "7.0°E",
+          "satellite": "Eutelsat 7C",
+          "frequency": "10887",
+          "polarization": "V",
+          "symbol_rate": "30000",
+          "system": "DVB-S2, QPSK, MPEG-4, HD",
+          "encryption": "Irdeto",
+          "package": ""
+        },
+        {
+          "position": "42.0°E",
+          "satellite": "Türksat 3A",
+          "frequency": "11676",
+          "polarization": "V",
+          "symbol_rate": "24444",
+          "system": "DVB-S, MPEG-4, HD",
+          "encryption": "Irdeto",
+          "package": ""
+        }
+      ],
+      "tuning_lines": [
+        "Eutelsat 7C (7.0°E) | 10887 V | SR 30000",
+        "Türksat 3A (42.0°E) | 11676 V | SR 24444"
+      ],
+      "available": true,
+      "checked_at": "2026-12-04T22:11:18Z"
+    },
+    "fpt-play": {
+      "name": "FPT Play",
+      "slug": "fpt-play",
+      "country": "vietnam",
+      "page": "https://www.livesoccertv.com/channels/fpt-play/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/fpt-play.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:11:19Z"
+    },
+    "canalplus-live-8-fr": {
+      "name": "Canal+ Live 8",
+      "slug": "canalplus-live-8-fr",
+      "country": "andorra",
+      "page": "https://www.livesoccertv.com/channels/canalplus-live-8-fr/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/canalplus-live-8-fr.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:11:22Z"
+    },
+    "televisao-publica-angola": {
+      "name": "TPA",
+      "slug": "televisao-publica-angola",
+      "country": "angola",
+      "page": "https://www.livesoccertv.com/channels/televisao-publica-angola/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/televisao-publica-angola.png",
+      "tunings": [
+        {
+          "position": "35.9°E",
+          "satellite": "Eutelsat 36B",
+          "frequency": "11429",
+          "polarization": "V",
+          "symbol_rate": "30000",
+          "system": "DVB-S2, QPSK, MPEG-4",
+          "encryption": "Nagravision",
+          "package": ""
+        },
+        {
+          "position": "7.0°E",
+          "satellite": "Eutelsat 7B",
+          "frequency": "11221",
+          "polarization": "H",
+          "symbol_rate": "27500",
+          "system": "DVB-S, MPEG-2",
+          "encryption": "",
+          "package": ""
+        },
+        {
+          "position": "7.0°E",
+          "satellite": "Eutelsat 7B",
+          "frequency": "12604",
+          "polarization": "H",
+          "symbol_rate": "29981",
+          "system": "DVB-S2, 8PSK, MPEG-4",
+          "encryption": "",
+          "package": ""
+        },
+        {
+          "position": "7.0°E",
+          "satellite": "Eutelsat 7B",
+          "frequency": "21571",
+          "polarization": "H",
+          "symbol_rate": "2441",
+          "system": "DVB-S, MPEG-2",
+          "encryption": "",
+          "package": ""
+        }
+      ],
+      "tuning_lines": [
+        "Eutelsat 36B (35.9°E) | 11429 V | SR 30000",
+        "Eutelsat 7B (7.0°E) | 11221 H | SR 27500",
+        "Eutelsat 7B (7.0°E) | 12604 H | SR 29981",
+        "Eutelsat 7B (7.0°E) | 21571 H | SR 2441"
+      ],
+      "available": true,
+      "checked_at": "2026-12-04T22:11:25Z"
+    },
+    "telenet-sporting-2": {
+      "name": "Play Sports 2",
+      "slug": "telenet-sporting-2",
+      "country": "belgium",
+      "page": "https://www.livesoccertv.com/channels/telenet-sporting-2/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/telenet-sporting-2.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:11:25Z"
+    },
+    "ortb": {
+      "name": "Benin TV",
+      "slug": "ortb",
+      "country": "benin",
+      "page": "https://www.livesoccertv.com/channels/ortb/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/ortb.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:11:28Z"
+    },
+    "arena-sport-2-bosnia": {
+      "name": "Arena Sport 2",
+      "slug": "arena-sport-2-bosnia",
+      "country": "bosnia and herzegovina",
+      "page": "https://www.livesoccertv.com/channels/arena-sport-2-bosnia/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/arena-sport-2-bosnia.png",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:11:29Z"
+    },
+    "ytv-botswana": {
+      "name": "YTV",
+      "slug": "ytv-botswana",
+      "country": "botswana",
+      "page": "https://www.livesoccertv.com/channels/ytv-botswana/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/ytv-botswana.jpg",
+      "tunings": [],
+      "tuning_lines": [],
+      "available": false,
+      "checked_at": "2026-12-04T22:11:31Z"
+    },
+    "astro-supersport-2": {
+      "name": "Astro Premier League 2",
+      "slug": "astro-supersport-2",
+      "country": "brunei darussalam",
+      "page": "https://www.livesoccertv.com/channels/astro-supersport-2/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/astro-supersport-2.png",
+      "tunings": [
+        {
+          "position": "91.5°E",
+          "satellite": "Measat 3",
+          "frequency": "11142",
+          "polarization": "V",
+          "symbol_rate": "30000",
+          "system": "DVB-S, MPEG-2",
+          "encryption": "Videoguard",
+          "package": ""
+        },
+        {
+          "position": "91.5°E",
+          "satellite": "Measat 3",
+          "frequency": "11482",
+          "polarization": "V",
+          "symbol_rate": "30000",
+          "system": "DVB-S, MPEG-2",
+          "encryption": "Videoguard",
+          "package": ""
+        },
+        {
+          "position": "91.5°E",
+          "satellite": "Measat 3B",
+          "frequency": "10812",
+          "polarization": "V",
+          "symbol_rate": "30000",
+          "system": "DVB-S2, 8PSK, MPEG-4, HD",
+          "encryption": "Videoguard",
+          "package": ""
+        }
+      ],
+      "tuning_lines": [
+        "Measat 3 (91.5°E) | 11142 V | SR 30000",
+        "Measat 3 (91.5°E) | 11482 V | SR 30000",
+        "Measat 3B (91.5°E) | 10812 V | SR 30000"
+      ],
+      "available": true,
+      "checked_at": "2026-12-04T22:11:34Z"
+    },
+    "rtb": {
+      "name": "RTB",
+      "slug": "rtb",
+      "country": "burkina faso",
+      "page": "https://www.livesoccertv.com/channels/rtb/",
+      "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/rtb.png",
+      "tunings": [
+        {
+          "position": "16.0°E",
+          "satellite": "Eutelsat 16A",
+          "frequency": "10804",
+          "polarization": "H",
+          "symbol_rate": "30000",
+          "system": "DVB-S2, 8PSK, MPEG-4",
+          "encryption": "",
+          "package": ""
+        },
+        {
+          "position": "3.1°E",
+          "satellite": "Eutelsat 3B",
+          "frequency": "3729",
+          "polarization": "L",
+          "symbol_rate": "16833",
+          "system": "DVB-S2, 8PSK, MPEG-4",
+          "encryption": "",
+          "package": ""
+        },
+        {
+          "position": "9.0°E",
+          "satellite": "Eutelsat 9B",
+          "frequency": "11900",
+          "polarization": "H",
+          "symbol_rate": "27500",
+          "system": "DVB-S2, 8PSK, MPEG-4",
+          "encryption": "",
+          "package": ""
+        },
+        {
+          "position": "22.0°W",
+          "satellite": "SES 4",
+          "frequency": "10986",
+          "polarization": "V",
+          "symbol_rate": "30000",
+          "system": "DVB-S, MPEG-2",
+          "encryption": "Mediaguard",
+          "package": ""
+        },
+        {
+          "position": "5.0°E",
+          "satellite": "SES 5",
+          "frequency": "11766",
+          "polarization": "H",
+          "symbol_rate": "27500",
+          "system": "DVB-S2, 8PSK, MPEG-4",
+          "encryption": "Conax",
+          "package": ""
+        }
+      ],
+      "tuning_lines": [
+        "Eutelsat 16A (16.0°E) | 10804 H | SR 30000",
+        "Eutelsat 3B (3.1°E) | 3729 L | SR 16833",
+        "Eutelsat 9B (9.0°E) | 11900 H | SR 27500",
+        "SES 4 (22.0°W) | 10986 V | SR 30000",
+        "SES 5 (5.0°E) | 11766 H | SR 27500"
+      ],
+      "available": true,
+      "checked_at": "2026-12-04T22:11:35Z"
     }
   }
 }
