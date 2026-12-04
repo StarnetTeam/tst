@@ -75,7 +75,7 @@ HEADERS = {
 DELAY = float(os.environ.get("REQ_DELAY", "0.4"))
 RETRIES = int(os.environ.get("REQ_RETRIES", "3"))
 TIMEOUT = int(os.environ.get("REQ_TIMEOUT", "45"))
-MAX_NEW_CHANNELS = int(os.environ.get("MAX_NEW_CHANNELS", "60"))
+MAX_NEW_CHANNELS = int(os.environ.get("MAX_NEW_CHANNELS", "250"))
 CACHE_TTL_DAYS = int(os.environ.get("CACHE_TTL_DAYS", "7"))  # إعادة فحص القنوات القديمة بعد أسبوع
 
 
@@ -408,6 +408,38 @@ def parse_channel_page(body: str):
     return out
 
 
+def parse_match_channels(body: str):
+    """كل قنوات المباراة من صفحة المباراة (قسم International Coverage وغيره)."""
+    soup = BeautifulSoup(body, "lxml")
+    blocks = soup.select("#dynamic-international-tv")
+    if not blocks:
+        blocks = soup.select("table.ichannels")
+    if not blocks:
+        blocks = [soup]
+    chans, seen = [], set()
+    for blk in blocks:
+        for tr in blk.find_all("tr"):
+            country = ""
+            fl = tr.find("span", class_=lambda c: bool(c) and "flag" in c)
+            if fl:
+                for c in (fl.get("class") or []):
+                    if c != "flag" and not c.startswith("flag-"):
+                        country = c.replace("-", " ")
+                        break
+            for a in tr.select('a[href^="/channels/"]'):
+                href = a.get("href") or ""
+                slug = slug_of(href)
+                if not slug or slug in seen:
+                    continue
+                name = _LOGO_TAIL.sub("", clean(a.get_text(" ", strip=True) or a.get("title") or ""))
+                if not name:
+                    continue
+                seen.add(slug)
+                chans.append({"name": name, "key": slug, "slug": slug,
+                              "country": country, "page": urljoin(BASE, href)})
+    return chans
+
+
 def tuning_line(t: dict) -> str:
     sat = t.get("satellite") or ""
     pos = t.get("position") or ""
@@ -583,9 +615,25 @@ def fetch_feeds(f: Fetcher, date_str: str):
                 sat_raw,
                 f"{fm.group(1)} {fm.group(2).upper()}" if fm else "",
                 f"SR {fm.group(3)}" if fm else ""] if p]),
-            "source": "https://t.me/pomfeed",
         })
+    for x in feeds:
+        x.pop("id", None)
+        x.pop("source", None)
     log(f"[feeds] parsed {len(feeds)} feeds for {date_str}")
+    return feeds
+
+
+def write_feeds(f: Fetcher, date_str: str):
+    """كتابة Feeds.json (بدون id/source لا على مستوى الفيد ولا على مستوى الملف)."""
+    feeds = fetch_feeds(f, date_str)
+    save_json(FEEDS_FILE, {
+        "generated_at_utc": iso_utc(now_local()),
+        "generated_at_local": now_local().strftime("%Y-%m-%d %H:%M"),
+        "timezone": TZ_NAME,
+        "date": date_str,
+        "count": len(feeds),
+        "feeds": feeds,
+    })
     return feeds
 
 
@@ -597,6 +645,8 @@ def main():
     ap.add_argument("--date", default=today_local_str())
     ap.add_argument("--limit-new", type=int, default=MAX_NEW_CHANNELS)
     ap.add_argument("--no-feeds", action="store_true")
+    ap.add_argument("--no-match-pages", action="store_true",
+                    help="تعطيل قراءة صفحة المباراة (قنوات الشاشة الرئيسية فقط)")
     ap.add_argument("--strict", action="store_true",
                     help="إرجاع كود فشل (2) لو لم تُجلب أي مباراة")
     args = ap.parse_args()
@@ -612,6 +662,29 @@ def main():
     # لو صفر مباريات: المصدر محجوب أو الصفحة تغيّرت -> نحفظ القديم ولا نمحوه
     if not matches:
         return fail_soft(args, date_str, f, sched_url)
+
+    # ---------- توسيع القنوات من صفحة كل مباراة ----------
+    for m in matches:
+        base = list(m["channels"])
+        before = len(base)
+        extra = []
+        url = (m.get("match_url") or "").split("#")[0]
+        if url and not args.no_match_pages:
+            body_m = f.get(url)
+            if body_m:
+                extra = parse_match_channels(body_m)
+        merged, seen_slug = [], set()
+        for ch in base + extra:
+            k = ch["slug"]
+            if not k or k in seen_slug:
+                continue
+            seen_slug.add(k)
+            ch["key"] = k
+            merged.append(ch)
+        m["channels"] = merged
+        m["_candidates"] = len(merged)
+        log(f"[match] {m['home']['name']} vs {m['away']['name']}: {before} -> {len(merged)} channels")
+        time.sleep(DELAY)
 
     cache_obj = load_json(CACHE_FILE, {"meta": {}, "channels": {}})
     if "channels" not in cache_obj:
@@ -672,8 +745,10 @@ def main():
                 "tunings": e.get("tunings") or [],
             })
         m2 = dict(m)
-        m2["channels"] = chans
+        m2.pop("match_url", None)
+        m2.pop("_candidates", None)
         m2["channels_count"] = len(chans)
+        m2["channels"] = chans
         out_matches.append(m2)
 
     result = {
@@ -681,12 +756,6 @@ def main():
         "generated_at_local": now_local().strftime("%Y-%m-%d %H:%M"),
         "timezone": TZ_NAME,
         "date": date_str,
-        "source": {
-            "schedule": sched_url,
-            "channel_pages": f"{BASE}/channels/<slug>/",
-            "feeds": "https://t.me/pomfeed (via tg.i-c-a.su RSS)",
-            "note": "بيانات الأقمار/الترددات من صفحة كل قناة على LiveSoccerTV؛ القنوات بلا قمر أو تردد تُستبعد.",
-        },
         "stats": {
             "matches": len(out_matches),
             "matches_with_channels": sum(1 for m in out_matches if m["channels"]),
@@ -694,6 +763,7 @@ def main():
             "channels_dropped_no_sat_or_freq": len(dropped),
             "cache_size": len(cache),
             "new_channels_scraped": len(todo),
+            "channel_candidates": sum(m.get("_candidates", 0) for m in matches),
         },
         "matches": out_matches,
     }
@@ -707,16 +777,7 @@ def main():
 
     # ---------- الفيدات ----------
     if not args.no_feeds:
-        feeds = fetch_feeds(f, date_str)
-        save_json(FEEDS_FILE, {
-            "generated_at_utc": iso_utc(now_local()),
-            "generated_at_local": now_local().strftime("%Y-%m-%d %H:%M"),
-            "timezone": TZ_NAME,
-            "date": date_str,
-            "source": {"channel": "https://t.me/pomfeed", "feed": RSS_URL},
-            "count": len(feeds),
-            "feeds": feeds,
-        })
+        write_feeds(f, date_str)
 
     if not out_matches:
         log("[main] WARNING: no matches parsed — check Cloudflare/HTML changes")
@@ -747,14 +808,7 @@ def fail_soft(args, date_str, f, sched_url):
         log("[main] no previous matches.json to keep")
     log("[main] matches.json NOT overwritten")
     if not args.no_feeds:
-        feeds = fetch_feeds(f, date_str)
-        save_json(FEEDS_FILE, {
-            "generated_at_utc": iso_utc(now_local()),
-            "generated_at_local": now_local().strftime("%Y-%m-%d %H:%M"),
-            "timezone": TZ_NAME, "date": date_str,
-            "source": {"channel": "https://t.me/pomfeed", "feed": RSS_URL},
-            "count": len(feeds), "feeds": feeds,
-        })
+        write_feeds(f, date_str)
     return 2 if args.strict else 0
 
 
