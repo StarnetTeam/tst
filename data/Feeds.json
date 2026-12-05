@@ -1,8 +1,26 @@
 {
-  "generated_at_utc": "2026-12-04T22:11:41Z",
-  "generated_at_local": "2026-12-05 00:11",
+  "generated_at_utc": "2026-12-05T02:06:21Z",
+  "generated_at_local": "2026-12-05 04:06",
   "timezone": "Africa/Cairo",
   "date": "2026-12-05",
-  "count": 0,
-  "feeds": []
+  "count": 1,
+  "feeds": [
+    {
+      "published_at_utc": "2026-12-05T00:17:31Z",
+      "published_at_local": "2026-12-05 02:17",
+      "category": "OTHER",
+      "competition": "1W",
+      "match": "BELGIAN CUP",
+      "satellite": "📡 BELGIAN FOOTBALL @ 7°E, 10°E",
+      "position": "7.0°E",
+      "frequency": 11466,
+      "polarization": "V",
+      "symbol_rate": 16960,
+      "encryption": "BISS",
+      "key_cw": "FC D1 12 DF 04 CC 80 50",
+      "service_id": "HOL324 FEED FR Newslive.nl",
+      "quality": "HD",
+      "tuning_line": "📡 BELGIAN FOOTBALL @ 7°E, 10°E | 11466 V | SR 16960"
+    }
+  ]
 }
